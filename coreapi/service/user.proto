@@ -369,6 +369,44 @@ message IssueSessionJwtResult {
   google.protobuf.Timestamp expires_at = 2;
 }
 
+// Issues a session JWT using a user ID for a member, anonymous user, or lead.
+// Deleted and unified users are not supported.
+//
+// The expiration duration must be between 1 minute and 30 days.
+// Defaults to 1 minute if unset.
+message IssueSessionJwtByUserIdRequest {
+  // User ID to issue a token for.
+  string user_id = 1 [(buf.validate.field).required = true];
+
+  // Channel ID the user belongs to.
+  string channel_id = 2 [(buf.validate.field).required = true];
+
+  // Token validity duration. Defaults to 1 minute if unset.
+  //
+  // +kubebuilder:validation:Nullable
+  google.protobuf.Duration expiration = 3 [
+    (buf.validate.field).cel = {
+      id: "duration.gte"
+      message: "expiration must be at least 1 minute"
+      expression: "this >= duration('60s')"
+    },
+    (buf.validate.field).cel = {
+      id: "duration.lte"
+      message: "expiration must be no more than 30 days"
+      expression: "this <= duration('2592000s')"
+    }
+  ];
+}
+
+// Response for session JWT issuance by user ID.
+message IssueSessionJwtByUserIdResult {
+  // Issued session JWT token.
+  string session_jwt = 1;
+
+  // Timestamp when the token expires.
+  google.protobuf.Timestamp expires_at = 2;
+}
+
 // Issues a user token for SDK authentication.
 message IssueUserTokenRequest {
   // User ID to issue a token for.

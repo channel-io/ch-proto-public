@@ -142,6 +142,16 @@ public final class User extends com.google.protobuf.GeneratedFile {
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_coreapi_service_IssueSessionJwtResult_fieldAccessorTable;
   static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_coreapi_service_IssueSessionJwtByUserIdRequest_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_coreapi_service_IssueSessionJwtByUserIdRequest_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_coreapi_service_IssueSessionJwtByUserIdResult_descriptor;
+  static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_coreapi_service_IssueSessionJwtByUserIdResult_fieldAccessorTable;
+  static final com.google.protobuf.Descriptors.Descriptor
     internal_static_coreapi_service_IssueUserTokenRequest_descriptor;
   static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
@@ -282,26 +292,38 @@ public final class User extends com.google.protobuf.GeneratedFile {
       "592000s\')R\nexpiration\"s\n\025IssueSessionJwt" +
       "Result\022\037\n\013session_jwt\030\001 \001(\tR\nsessionJwt\022" +
       "9\n\nexpires_at\030\002 \001(\0132\032.google.protobuf.Ti" +
-      "mestampR\texpiresAt\"_\n\025IssueUserTokenRequ" +
-      "est\022\037\n\007user_id\030\001 \001(\tB\006\272H\003\310\001\001R\006userId\022%\n\n" +
-      "channel_id\030\002 \001(\tB\006\272H\003\310\001\001R\tchannelId\"g\n\024I" +
-      "ssueUserTokenResult\022\024\n\005token\030\001 \001(\tR\005toke" +
-      "n\0229\n\ndisable_at\030\002 \001(\0132\032.google.protobuf." +
-      "TimestampR\tdisableAt\"\304\001\n\037IssueUserTokenB" +
-      "yMemberIdRequest\022z\n\tmember_id\030\001 \001(\tB]\272HZ" +
-      "r\0072\005^\\S*$\272\001K\n\rstring.maxLen\022(value must " +
-      "be no more than 64 characters\032\020size(this" +
-      ") <= 64\310\001\001R\010memberId\022%\n\nchannel_id\030\002 \001(\t" +
-      "B\006\272H\003\310\001\001R\tchannelId\"q\n\036IssueUserTokenByM" +
-      "emberIdResult\022\024\n\005token\030\001 \001(\tR\005token\0229\n\nd" +
-      "isable_at\030\002 \001(\0132\032.google.protobuf.Timest" +
-      "ampR\tdisableAt\"Z\n\020TouchUserRequest\022\037\n\007us" +
-      "er_id\030\001 \001(\tB\006\272H\003\310\001\001R\006userId\022%\n\nchannel_i" +
-      "d\030\002 \001(\tB\006\272H\003\310\001\001R\tchannelId\":\n\017TouchUserR" +
-      "esult\022\'\n\004user\030\001 \001(\0132\023.coreapi.model.User" +
-      "R\004userBf\n(io.channel.api.proto.pub.corea" +
-      "pi.serviceP\001Z8github.com/channel-io/ch-p" +
-      "roto-public/coreapi/go/serviceb\006proto3"
+      "mestampR\texpiresAt\"\323\002\n\036IssueSessionJwtBy" +
+      "UserIdRequest\022\037\n\007user_id\030\001 \001(\tB\006\272H\003\310\001\001R\006" +
+      "userId\022%\n\nchannel_id\030\002 \001(\tB\006\272H\003\310\001\001R\tchan" +
+      "nelId\022\350\001\n\nexpiration\030\003 \001(\0132\031.google.prot" +
+      "obuf.DurationB\254\001\272H\250\001\272\001M\n\014duration.gte\022$e" +
+      "xpiration must be at least 1 minute\032\027thi" +
+      "s >= duration(\'60s\')\272\001U\n\014duration.lte\022\'e" +
+      "xpiration must be no more than 30 days\032\034" +
+      "this <= duration(\'2592000s\')R\nexpiration" +
+      "\"{\n\035IssueSessionJwtByUserIdResult\022\037\n\013ses" +
+      "sion_jwt\030\001 \001(\tR\nsessionJwt\0229\n\nexpires_at" +
+      "\030\002 \001(\0132\032.google.protobuf.TimestampR\texpi" +
+      "resAt\"_\n\025IssueUserTokenRequest\022\037\n\007user_i" +
+      "d\030\001 \001(\tB\006\272H\003\310\001\001R\006userId\022%\n\nchannel_id\030\002 " +
+      "\001(\tB\006\272H\003\310\001\001R\tchannelId\"g\n\024IssueUserToken" +
+      "Result\022\024\n\005token\030\001 \001(\tR\005token\0229\n\ndisable_" +
+      "at\030\002 \001(\0132\032.google.protobuf.TimestampR\tdi" +
+      "sableAt\"\304\001\n\037IssueUserTokenByMemberIdRequ" +
+      "est\022z\n\tmember_id\030\001 \001(\tB]\272HZr\0072\005^\\S*$\272\001K\n" +
+      "\rstring.maxLen\022(value must be no more th" +
+      "an 64 characters\032\020size(this) <= 64\310\001\001R\010m" +
+      "emberId\022%\n\nchannel_id\030\002 \001(\tB\006\272H\003\310\001\001R\tcha" +
+      "nnelId\"q\n\036IssueUserTokenByMemberIdResult" +
+      "\022\024\n\005token\030\001 \001(\tR\005token\0229\n\ndisable_at\030\002 \001" +
+      "(\0132\032.google.protobuf.TimestampR\tdisableA" +
+      "t\"Z\n\020TouchUserRequest\022\037\n\007user_id\030\001 \001(\tB\006" +
+      "\272H\003\310\001\001R\006userId\022%\n\nchannel_id\030\002 \001(\tB\006\272H\003\310" +
+      "\001\001R\tchannelId\":\n\017TouchUserResult\022\'\n\004user" +
+      "\030\001 \001(\0132\023.coreapi.model.UserR\004userBf\n(io." +
+      "channel.api.proto.pub.coreapi.serviceP\001Z" +
+      "8github.com/channel-io/ch-proto-public/c" +
+      "oreapi/go/serviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -452,38 +474,50 @@ public final class User extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_coreapi_service_IssueSessionJwtResult_descriptor,
         new java.lang.String[] { "SessionJwt", "ExpiresAt", });
-    internal_static_coreapi_service_IssueUserTokenRequest_descriptor =
+    internal_static_coreapi_service_IssueSessionJwtByUserIdRequest_descriptor =
       getDescriptor().getMessageType(22);
+    internal_static_coreapi_service_IssueSessionJwtByUserIdRequest_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_coreapi_service_IssueSessionJwtByUserIdRequest_descriptor,
+        new java.lang.String[] { "UserId", "ChannelId", "Expiration", });
+    internal_static_coreapi_service_IssueSessionJwtByUserIdResult_descriptor =
+      getDescriptor().getMessageType(23);
+    internal_static_coreapi_service_IssueSessionJwtByUserIdResult_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_coreapi_service_IssueSessionJwtByUserIdResult_descriptor,
+        new java.lang.String[] { "SessionJwt", "ExpiresAt", });
+    internal_static_coreapi_service_IssueUserTokenRequest_descriptor =
+      getDescriptor().getMessageType(24);
     internal_static_coreapi_service_IssueUserTokenRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_coreapi_service_IssueUserTokenRequest_descriptor,
         new java.lang.String[] { "UserId", "ChannelId", });
     internal_static_coreapi_service_IssueUserTokenResult_descriptor =
-      getDescriptor().getMessageType(23);
+      getDescriptor().getMessageType(25);
     internal_static_coreapi_service_IssueUserTokenResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_coreapi_service_IssueUserTokenResult_descriptor,
         new java.lang.String[] { "Token", "DisableAt", });
     internal_static_coreapi_service_IssueUserTokenByMemberIdRequest_descriptor =
-      getDescriptor().getMessageType(24);
+      getDescriptor().getMessageType(26);
     internal_static_coreapi_service_IssueUserTokenByMemberIdRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_coreapi_service_IssueUserTokenByMemberIdRequest_descriptor,
         new java.lang.String[] { "MemberId", "ChannelId", });
     internal_static_coreapi_service_IssueUserTokenByMemberIdResult_descriptor =
-      getDescriptor().getMessageType(25);
+      getDescriptor().getMessageType(27);
     internal_static_coreapi_service_IssueUserTokenByMemberIdResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_coreapi_service_IssueUserTokenByMemberIdResult_descriptor,
         new java.lang.String[] { "Token", "DisableAt", });
     internal_static_coreapi_service_TouchUserRequest_descriptor =
-      getDescriptor().getMessageType(26);
+      getDescriptor().getMessageType(28);
     internal_static_coreapi_service_TouchUserRequest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_coreapi_service_TouchUserRequest_descriptor,
         new java.lang.String[] { "UserId", "ChannelId", });
     internal_static_coreapi_service_TouchUserResult_descriptor =
-      getDescriptor().getMessageType(27);
+      getDescriptor().getMessageType(29);
     internal_static_coreapi_service_TouchUserResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_coreapi_service_TouchUserResult_descriptor,

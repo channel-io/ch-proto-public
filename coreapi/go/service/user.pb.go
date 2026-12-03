@@ -1319,6 +1319,131 @@ func (x *IssueSessionJwtResult) GetExpiresAt() *timestamppb.Timestamp {
 	return nil
 }
 
+// Issues a session JWT using a user ID for a member, anonymous user, or lead.
+// Deleted and unified users are not supported.
+//
+// The expiration duration must be between 1 minute and 30 days.
+// Defaults to 1 minute if unset.
+type IssueSessionJwtByUserIdRequest struct {
+	state protoimpl.MessageState `protogen:"open.v1"`
+	// User ID to issue a token for.
+	UserId string `protobuf:"bytes,1,opt,name=user_id,json=userId,proto3" json:"user_id,omitempty"`
+	// Channel ID the user belongs to.
+	ChannelId string `protobuf:"bytes,2,opt,name=channel_id,json=channelId,proto3" json:"channel_id,omitempty"`
+	// Token validity duration. Defaults to 1 minute if unset.
+	//
+	// +kubebuilder:validation:Nullable
+	Expiration    *durationpb.Duration `protobuf:"bytes,3,opt,name=expiration,proto3" json:"expiration,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *IssueSessionJwtByUserIdRequest) Reset() {
+	*x = IssueSessionJwtByUserIdRequest{}
+	mi := &file_coreapi_service_user_proto_msgTypes[22]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *IssueSessionJwtByUserIdRequest) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*IssueSessionJwtByUserIdRequest) ProtoMessage() {}
+
+func (x *IssueSessionJwtByUserIdRequest) ProtoReflect() protoreflect.Message {
+	mi := &file_coreapi_service_user_proto_msgTypes[22]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use IssueSessionJwtByUserIdRequest.ProtoReflect.Descriptor instead.
+func (*IssueSessionJwtByUserIdRequest) Descriptor() ([]byte, []int) {
+	return file_coreapi_service_user_proto_rawDescGZIP(), []int{22}
+}
+
+func (x *IssueSessionJwtByUserIdRequest) GetUserId() string {
+	if x != nil {
+		return x.UserId
+	}
+	return ""
+}
+
+func (x *IssueSessionJwtByUserIdRequest) GetChannelId() string {
+	if x != nil {
+		return x.ChannelId
+	}
+	return ""
+}
+
+func (x *IssueSessionJwtByUserIdRequest) GetExpiration() *durationpb.Duration {
+	if x != nil {
+		return x.Expiration
+	}
+	return nil
+}
+
+// Response for session JWT issuance by user ID.
+type IssueSessionJwtByUserIdResult struct {
+	state protoimpl.MessageState `protogen:"open.v1"`
+	// Issued session JWT token.
+	SessionJwt string `protobuf:"bytes,1,opt,name=session_jwt,json=sessionJwt,proto3" json:"session_jwt,omitempty"`
+	// Timestamp when the token expires.
+	ExpiresAt     *timestamppb.Timestamp `protobuf:"bytes,2,opt,name=expires_at,json=expiresAt,proto3" json:"expires_at,omitempty"`
+	unknownFields protoimpl.UnknownFields
+	sizeCache     protoimpl.SizeCache
+}
+
+func (x *IssueSessionJwtByUserIdResult) Reset() {
+	*x = IssueSessionJwtByUserIdResult{}
+	mi := &file_coreapi_service_user_proto_msgTypes[23]
+	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+	ms.StoreMessageInfo(mi)
+}
+
+func (x *IssueSessionJwtByUserIdResult) String() string {
+	return protoimpl.X.MessageStringOf(x)
+}
+
+func (*IssueSessionJwtByUserIdResult) ProtoMessage() {}
+
+func (x *IssueSessionJwtByUserIdResult) ProtoReflect() protoreflect.Message {
+	mi := &file_coreapi_service_user_proto_msgTypes[23]
+	if x != nil {
+		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
+		if ms.LoadMessageInfo() == nil {
+			ms.StoreMessageInfo(mi)
+		}
+		return ms
+	}
+	return mi.MessageOf(x)
+}
+
+// Deprecated: Use IssueSessionJwtByUserIdResult.ProtoReflect.Descriptor instead.
+func (*IssueSessionJwtByUserIdResult) Descriptor() ([]byte, []int) {
+	return file_coreapi_service_user_proto_rawDescGZIP(), []int{23}
+}
+
+func (x *IssueSessionJwtByUserIdResult) GetSessionJwt() string {
+	if x != nil {
+		return x.SessionJwt
+	}
+	return ""
+}
+
+func (x *IssueSessionJwtByUserIdResult) GetExpiresAt() *timestamppb.Timestamp {
+	if x != nil {
+		return x.ExpiresAt
+	}
+	return nil
+}
+
 // Issues a user token for SDK authentication.
 type IssueUserTokenRequest struct {
 	state protoimpl.MessageState `protogen:"open.v1"`
@@ -1332,7 +1457,7 @@ type IssueUserTokenRequest struct {
 
 func (x *IssueUserTokenRequest) Reset() {
 	*x = IssueUserTokenRequest{}
-	mi := &file_coreapi_service_user_proto_msgTypes[22]
+	mi := &file_coreapi_service_user_proto_msgTypes[24]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1344,7 +1469,7 @@ func (x *IssueUserTokenRequest) String() string {
 func (*IssueUserTokenRequest) ProtoMessage() {}
 
 func (x *IssueUserTokenRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_coreapi_service_user_proto_msgTypes[22]
+	mi := &file_coreapi_service_user_proto_msgTypes[24]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1357,7 +1482,7 @@ func (x *IssueUserTokenRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use IssueUserTokenRequest.ProtoReflect.Descriptor instead.
 func (*IssueUserTokenRequest) Descriptor() ([]byte, []int) {
-	return file_coreapi_service_user_proto_rawDescGZIP(), []int{22}
+	return file_coreapi_service_user_proto_rawDescGZIP(), []int{24}
 }
 
 func (x *IssueUserTokenRequest) GetUserId() string {
@@ -1387,7 +1512,7 @@ type IssueUserTokenResult struct {
 
 func (x *IssueUserTokenResult) Reset() {
 	*x = IssueUserTokenResult{}
-	mi := &file_coreapi_service_user_proto_msgTypes[23]
+	mi := &file_coreapi_service_user_proto_msgTypes[25]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1399,7 +1524,7 @@ func (x *IssueUserTokenResult) String() string {
 func (*IssueUserTokenResult) ProtoMessage() {}
 
 func (x *IssueUserTokenResult) ProtoReflect() protoreflect.Message {
-	mi := &file_coreapi_service_user_proto_msgTypes[23]
+	mi := &file_coreapi_service_user_proto_msgTypes[25]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1412,7 +1537,7 @@ func (x *IssueUserTokenResult) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use IssueUserTokenResult.ProtoReflect.Descriptor instead.
 func (*IssueUserTokenResult) Descriptor() ([]byte, []int) {
-	return file_coreapi_service_user_proto_rawDescGZIP(), []int{23}
+	return file_coreapi_service_user_proto_rawDescGZIP(), []int{25}
 }
 
 func (x *IssueUserTokenResult) GetToken() string {
@@ -1445,7 +1570,7 @@ type IssueUserTokenByMemberIdRequest struct {
 
 func (x *IssueUserTokenByMemberIdRequest) Reset() {
 	*x = IssueUserTokenByMemberIdRequest{}
-	mi := &file_coreapi_service_user_proto_msgTypes[24]
+	mi := &file_coreapi_service_user_proto_msgTypes[26]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1457,7 +1582,7 @@ func (x *IssueUserTokenByMemberIdRequest) String() string {
 func (*IssueUserTokenByMemberIdRequest) ProtoMessage() {}
 
 func (x *IssueUserTokenByMemberIdRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_coreapi_service_user_proto_msgTypes[24]
+	mi := &file_coreapi_service_user_proto_msgTypes[26]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1470,7 +1595,7 @@ func (x *IssueUserTokenByMemberIdRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use IssueUserTokenByMemberIdRequest.ProtoReflect.Descriptor instead.
 func (*IssueUserTokenByMemberIdRequest) Descriptor() ([]byte, []int) {
-	return file_coreapi_service_user_proto_rawDescGZIP(), []int{24}
+	return file_coreapi_service_user_proto_rawDescGZIP(), []int{26}
 }
 
 func (x *IssueUserTokenByMemberIdRequest) GetMemberId() string {
@@ -1500,7 +1625,7 @@ type IssueUserTokenByMemberIdResult struct {
 
 func (x *IssueUserTokenByMemberIdResult) Reset() {
 	*x = IssueUserTokenByMemberIdResult{}
-	mi := &file_coreapi_service_user_proto_msgTypes[25]
+	mi := &file_coreapi_service_user_proto_msgTypes[27]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1512,7 +1637,7 @@ func (x *IssueUserTokenByMemberIdResult) String() string {
 func (*IssueUserTokenByMemberIdResult) ProtoMessage() {}
 
 func (x *IssueUserTokenByMemberIdResult) ProtoReflect() protoreflect.Message {
-	mi := &file_coreapi_service_user_proto_msgTypes[25]
+	mi := &file_coreapi_service_user_proto_msgTypes[27]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1525,7 +1650,7 @@ func (x *IssueUserTokenByMemberIdResult) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use IssueUserTokenByMemberIdResult.ProtoReflect.Descriptor instead.
 func (*IssueUserTokenByMemberIdResult) Descriptor() ([]byte, []int) {
-	return file_coreapi_service_user_proto_rawDescGZIP(), []int{25}
+	return file_coreapi_service_user_proto_rawDescGZIP(), []int{27}
 }
 
 func (x *IssueUserTokenByMemberIdResult) GetToken() string {
@@ -1556,7 +1681,7 @@ type TouchUserRequest struct {
 
 func (x *TouchUserRequest) Reset() {
 	*x = TouchUserRequest{}
-	mi := &file_coreapi_service_user_proto_msgTypes[26]
+	mi := &file_coreapi_service_user_proto_msgTypes[28]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1568,7 +1693,7 @@ func (x *TouchUserRequest) String() string {
 func (*TouchUserRequest) ProtoMessage() {}
 
 func (x *TouchUserRequest) ProtoReflect() protoreflect.Message {
-	mi := &file_coreapi_service_user_proto_msgTypes[26]
+	mi := &file_coreapi_service_user_proto_msgTypes[28]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1581,7 +1706,7 @@ func (x *TouchUserRequest) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TouchUserRequest.ProtoReflect.Descriptor instead.
 func (*TouchUserRequest) Descriptor() ([]byte, []int) {
-	return file_coreapi_service_user_proto_rawDescGZIP(), []int{26}
+	return file_coreapi_service_user_proto_rawDescGZIP(), []int{28}
 }
 
 func (x *TouchUserRequest) GetUserId() string {
@@ -1608,7 +1733,7 @@ type TouchUserResult struct {
 
 func (x *TouchUserResult) Reset() {
 	*x = TouchUserResult{}
-	mi := &file_coreapi_service_user_proto_msgTypes[27]
+	mi := &file_coreapi_service_user_proto_msgTypes[29]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1620,7 +1745,7 @@ func (x *TouchUserResult) String() string {
 func (*TouchUserResult) ProtoMessage() {}
 
 func (x *TouchUserResult) ProtoReflect() protoreflect.Message {
-	mi := &file_coreapi_service_user_proto_msgTypes[27]
+	mi := &file_coreapi_service_user_proto_msgTypes[29]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1633,7 +1758,7 @@ func (x *TouchUserResult) ProtoReflect() protoreflect.Message {
 
 // Deprecated: Use TouchUserResult.ProtoReflect.Descriptor instead.
 func (*TouchUserResult) Descriptor() ([]byte, []int) {
-	return file_coreapi_service_user_proto_rawDescGZIP(), []int{27}
+	return file_coreapi_service_user_proto_rawDescGZIP(), []int{29}
 }
 
 func (x *TouchUserResult) GetUser() *model.User {
@@ -1684,7 +1809,7 @@ type PatchUserRequest_PatchUserBody struct {
 
 func (x *PatchUserRequest_PatchUserBody) Reset() {
 	*x = PatchUserRequest_PatchUserBody{}
-	mi := &file_coreapi_service_user_proto_msgTypes[28]
+	mi := &file_coreapi_service_user_proto_msgTypes[30]
 	ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 	ms.StoreMessageInfo(mi)
 }
@@ -1696,7 +1821,7 @@ func (x *PatchUserRequest_PatchUserBody) String() string {
 func (*PatchUserRequest_PatchUserBody) ProtoMessage() {}
 
 func (x *PatchUserRequest_PatchUserBody) ProtoReflect() protoreflect.Message {
-	mi := &file_coreapi_service_user_proto_msgTypes[28]
+	mi := &file_coreapi_service_user_proto_msgTypes[30]
 	if x != nil {
 		ms := protoimpl.X.MessageStateOf(protoimpl.Pointer(x))
 		if ms.LoadMessageInfo() == nil {
@@ -1883,6 +2008,20 @@ const file_coreapi_service_user_proto_rawDesc = "" +
 	"\vsession_jwt\x18\x01 \x01(\tR\n" +
 	"sessionJwt\x129\n" +
 	"\n" +
+	"expires_at\x18\x02 \x01(\v2\x1a.google.protobuf.TimestampR\texpiresAt\"\xd3\x02\n" +
+	"\x1eIssueSessionJwtByUserIdRequest\x12\x1f\n" +
+	"\auser_id\x18\x01 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\x06userId\x12%\n" +
+	"\n" +
+	"channel_id\x18\x02 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\tchannelId\x12\xe8\x01\n" +
+	"\n" +
+	"expiration\x18\x03 \x01(\v2\x19.google.protobuf.DurationB\xac\x01\xbaH\xa8\x01\xba\x01M\n" +
+	"\fduration.gte\x12$expiration must be at least 1 minute\x1a\x17this >= duration('60s')\xba\x01U\n" +
+	"\fduration.lte\x12'expiration must be no more than 30 days\x1a\x1cthis <= duration('2592000s')R\n" +
+	"expiration\"{\n" +
+	"\x1dIssueSessionJwtByUserIdResult\x12\x1f\n" +
+	"\vsession_jwt\x18\x01 \x01(\tR\n" +
+	"sessionJwt\x129\n" +
+	"\n" +
 	"expires_at\x18\x02 \x01(\v2\x1a.google.protobuf.TimestampR\texpiresAt\"_\n" +
 	"\x15IssueUserTokenRequest\x12\x1f\n" +
 	"\auser_id\x18\x01 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\x06userId\x12%\n" +
@@ -1921,7 +2060,7 @@ func file_coreapi_service_user_proto_rawDescGZIP() []byte {
 	return file_coreapi_service_user_proto_rawDescData
 }
 
-var file_coreapi_service_user_proto_msgTypes = make([]protoimpl.MessageInfo, 29)
+var file_coreapi_service_user_proto_msgTypes = make([]protoimpl.MessageInfo, 31)
 var file_coreapi_service_user_proto_goTypes = []any{
 	(*BatchGetUsersRequest)(nil),            // 0: coreapi.service.BatchGetUsersRequest
 	(*BatchGetUsersResult)(nil),             // 1: coreapi.service.BatchGetUsersResult
@@ -1945,49 +2084,53 @@ var file_coreapi_service_user_proto_goTypes = []any{
 	(*CreateLeadResult)(nil),                // 19: coreapi.service.CreateLeadResult
 	(*IssueSessionJwtRequest)(nil),          // 20: coreapi.service.IssueSessionJwtRequest
 	(*IssueSessionJwtResult)(nil),           // 21: coreapi.service.IssueSessionJwtResult
-	(*IssueUserTokenRequest)(nil),           // 22: coreapi.service.IssueUserTokenRequest
-	(*IssueUserTokenResult)(nil),            // 23: coreapi.service.IssueUserTokenResult
-	(*IssueUserTokenByMemberIdRequest)(nil), // 24: coreapi.service.IssueUserTokenByMemberIdRequest
-	(*IssueUserTokenByMemberIdResult)(nil),  // 25: coreapi.service.IssueUserTokenByMemberIdResult
-	(*TouchUserRequest)(nil),                // 26: coreapi.service.TouchUserRequest
-	(*TouchUserResult)(nil),                 // 27: coreapi.service.TouchUserResult
-	(*PatchUserRequest_PatchUserBody)(nil),  // 28: coreapi.service.PatchUserRequest.PatchUserBody
-	(*model.User)(nil),                      // 29: coreapi.model.User
-	(*model.Online)(nil),                    // 30: coreapi.model.Online
-	(*fieldmaskpb.FieldMask)(nil),           // 31: google.protobuf.FieldMask
-	(*structpb.Struct)(nil),                 // 32: google.protobuf.Struct
-	(*durationpb.Duration)(nil),             // 33: google.protobuf.Duration
-	(*timestamppb.Timestamp)(nil),           // 34: google.protobuf.Timestamp
+	(*IssueSessionJwtByUserIdRequest)(nil),  // 22: coreapi.service.IssueSessionJwtByUserIdRequest
+	(*IssueSessionJwtByUserIdResult)(nil),   // 23: coreapi.service.IssueSessionJwtByUserIdResult
+	(*IssueUserTokenRequest)(nil),           // 24: coreapi.service.IssueUserTokenRequest
+	(*IssueUserTokenResult)(nil),            // 25: coreapi.service.IssueUserTokenResult
+	(*IssueUserTokenByMemberIdRequest)(nil), // 26: coreapi.service.IssueUserTokenByMemberIdRequest
+	(*IssueUserTokenByMemberIdResult)(nil),  // 27: coreapi.service.IssueUserTokenByMemberIdResult
+	(*TouchUserRequest)(nil),                // 28: coreapi.service.TouchUserRequest
+	(*TouchUserResult)(nil),                 // 29: coreapi.service.TouchUserResult
+	(*PatchUserRequest_PatchUserBody)(nil),  // 30: coreapi.service.PatchUserRequest.PatchUserBody
+	(*model.User)(nil),                      // 31: coreapi.model.User
+	(*model.Online)(nil),                    // 32: coreapi.model.Online
+	(*fieldmaskpb.FieldMask)(nil),           // 33: google.protobuf.FieldMask
+	(*structpb.Struct)(nil),                 // 34: google.protobuf.Struct
+	(*durationpb.Duration)(nil),             // 35: google.protobuf.Duration
+	(*timestamppb.Timestamp)(nil),           // 36: google.protobuf.Timestamp
 }
 var file_coreapi_service_user_proto_depIdxs = []int32{
-	29, // 0: coreapi.service.BatchGetUsersResult.users:type_name -> coreapi.model.User
-	30, // 1: coreapi.service.BatchGetUsersResult.onlines:type_name -> coreapi.model.Online
-	29, // 2: coreapi.service.GetUserResult.user:type_name -> coreapi.model.User
-	30, // 3: coreapi.service.GetUserResult.online:type_name -> coreapi.model.Online
-	29, // 4: coreapi.service.GetUserByMemberIdResult.user:type_name -> coreapi.model.User
-	30, // 5: coreapi.service.GetUserByMemberIdResult.online:type_name -> coreapi.model.Online
-	29, // 6: coreapi.service.BlockUserResult.user:type_name -> coreapi.model.User
-	29, // 7: coreapi.service.UnblockUserResult.user:type_name -> coreapi.model.User
-	28, // 8: coreapi.service.PatchUserRequest.body:type_name -> coreapi.service.PatchUserRequest.PatchUserBody
-	31, // 9: coreapi.service.PatchUserRequest.update_mask:type_name -> google.protobuf.FieldMask
-	29, // 10: coreapi.service.PatchUserResult.user:type_name -> coreapi.model.User
-	32, // 11: coreapi.service.UpsertUserByMemberIdRequest.profile:type_name -> google.protobuf.Struct
-	32, // 12: coreapi.service.UpsertUserByMemberIdRequest.profile_once:type_name -> google.protobuf.Struct
-	29, // 13: coreapi.service.UpsertUserByMemberIdResult.user:type_name -> coreapi.model.User
-	32, // 14: coreapi.service.CreateLeadRequest.profile:type_name -> google.protobuf.Struct
-	29, // 15: coreapi.service.CreateLeadResult.user:type_name -> coreapi.model.User
-	33, // 16: coreapi.service.IssueSessionJwtRequest.expiration:type_name -> google.protobuf.Duration
-	34, // 17: coreapi.service.IssueSessionJwtResult.expires_at:type_name -> google.protobuf.Timestamp
-	34, // 18: coreapi.service.IssueUserTokenResult.disable_at:type_name -> google.protobuf.Timestamp
-	34, // 19: coreapi.service.IssueUserTokenByMemberIdResult.disable_at:type_name -> google.protobuf.Timestamp
-	29, // 20: coreapi.service.TouchUserResult.user:type_name -> coreapi.model.User
-	32, // 21: coreapi.service.PatchUserRequest.PatchUserBody.profile:type_name -> google.protobuf.Struct
-	32, // 22: coreapi.service.PatchUserRequest.PatchUserBody.profile_once:type_name -> google.protobuf.Struct
-	23, // [23:23] is the sub-list for method output_type
-	23, // [23:23] is the sub-list for method input_type
-	23, // [23:23] is the sub-list for extension type_name
-	23, // [23:23] is the sub-list for extension extendee
-	0,  // [0:23] is the sub-list for field type_name
+	31, // 0: coreapi.service.BatchGetUsersResult.users:type_name -> coreapi.model.User
+	32, // 1: coreapi.service.BatchGetUsersResult.onlines:type_name -> coreapi.model.Online
+	31, // 2: coreapi.service.GetUserResult.user:type_name -> coreapi.model.User
+	32, // 3: coreapi.service.GetUserResult.online:type_name -> coreapi.model.Online
+	31, // 4: coreapi.service.GetUserByMemberIdResult.user:type_name -> coreapi.model.User
+	32, // 5: coreapi.service.GetUserByMemberIdResult.online:type_name -> coreapi.model.Online
+	31, // 6: coreapi.service.BlockUserResult.user:type_name -> coreapi.model.User
+	31, // 7: coreapi.service.UnblockUserResult.user:type_name -> coreapi.model.User
+	30, // 8: coreapi.service.PatchUserRequest.body:type_name -> coreapi.service.PatchUserRequest.PatchUserBody
+	33, // 9: coreapi.service.PatchUserRequest.update_mask:type_name -> google.protobuf.FieldMask
+	31, // 10: coreapi.service.PatchUserResult.user:type_name -> coreapi.model.User
+	34, // 11: coreapi.service.UpsertUserByMemberIdRequest.profile:type_name -> google.protobuf.Struct
+	34, // 12: coreapi.service.UpsertUserByMemberIdRequest.profile_once:type_name -> google.protobuf.Struct
+	31, // 13: coreapi.service.UpsertUserByMemberIdResult.user:type_name -> coreapi.model.User
+	34, // 14: coreapi.service.CreateLeadRequest.profile:type_name -> google.protobuf.Struct
+	31, // 15: coreapi.service.CreateLeadResult.user:type_name -> coreapi.model.User
+	35, // 16: coreapi.service.IssueSessionJwtRequest.expiration:type_name -> google.protobuf.Duration
+	36, // 17: coreapi.service.IssueSessionJwtResult.expires_at:type_name -> google.protobuf.Timestamp
+	35, // 18: coreapi.service.IssueSessionJwtByUserIdRequest.expiration:type_name -> google.protobuf.Duration
+	36, // 19: coreapi.service.IssueSessionJwtByUserIdResult.expires_at:type_name -> google.protobuf.Timestamp
+	36, // 20: coreapi.service.IssueUserTokenResult.disable_at:type_name -> google.protobuf.Timestamp
+	36, // 21: coreapi.service.IssueUserTokenByMemberIdResult.disable_at:type_name -> google.protobuf.Timestamp
+	31, // 22: coreapi.service.TouchUserResult.user:type_name -> coreapi.model.User
+	34, // 23: coreapi.service.PatchUserRequest.PatchUserBody.profile:type_name -> google.protobuf.Struct
+	34, // 24: coreapi.service.PatchUserRequest.PatchUserBody.profile_once:type_name -> google.protobuf.Struct
+	25, // [25:25] is the sub-list for method output_type
+	25, // [25:25] is the sub-list for method input_type
+	25, // [25:25] is the sub-list for extension type_name
+	25, // [25:25] is the sub-list for extension extendee
+	0,  // [0:25] is the sub-list for field type_name
 }
 
 func init() { file_coreapi_service_user_proto_init() }
@@ -2002,7 +2145,7 @@ func file_coreapi_service_user_proto_init() {
 			GoPackagePath: reflect.TypeOf(x{}).PkgPath(),
 			RawDescriptor: unsafe.Slice(unsafe.StringData(file_coreapi_service_user_proto_rawDesc), len(file_coreapi_service_user_proto_rawDesc)),
 			NumEnums:      0,
-			NumMessages:   29,
+			NumMessages:   31,
 			NumExtensions: 0,
 			NumServices:   0,
 		},
