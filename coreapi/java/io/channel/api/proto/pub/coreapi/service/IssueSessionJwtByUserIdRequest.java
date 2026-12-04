@@ -12,6 +12,7 @@ package io.channel.api.proto.pub.coreapi.service;
  *
  * The expiration duration must be between 1 minute and 30 days.
  * Defaults to 1 minute if unset.
+ * A zero duration is also accepted for compatibility and does not use the default.
  * </pre>
  *
  * Protobuf type {@code coreapi.service.IssueSessionJwtByUserIdRequest}
@@ -390,6 +391,7 @@ private static final long serialVersionUID = 0L;
    *
    * The expiration duration must be between 1 minute and 30 days.
    * Defaults to 1 minute if unset.
+   * A zero duration is also accepted for compatibility and does not use the default.
    * </pre>
    *
    * Protobuf type {@code coreapi.service.IssueSessionJwtByUserIdRequest}

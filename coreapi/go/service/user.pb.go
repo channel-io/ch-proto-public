@@ -1324,6 +1324,7 @@ func (x *IssueSessionJwtResult) GetExpiresAt() *timestamppb.Timestamp {
 //
 // The expiration duration must be between 1 minute and 30 days.
 // Defaults to 1 minute if unset.
+// A zero duration is also accepted for compatibility and does not use the default.
 type IssueSessionJwtByUserIdRequest struct {
 	state protoimpl.MessageState `protogen:"open.v1"`
 	// User ID to issue a token for.
@@ -2008,15 +2009,15 @@ const file_coreapi_service_user_proto_rawDesc = "" +
 	"\vsession_jwt\x18\x01 \x01(\tR\n" +
 	"sessionJwt\x129\n" +
 	"\n" +
-	"expires_at\x18\x02 \x01(\v2\x1a.google.protobuf.TimestampR\texpiresAt\"\xd3\x02\n" +
+	"expires_at\x18\x02 \x01(\v2\x1a.google.protobuf.TimestampR\texpiresAt\"\x87\x03\n" +
 	"\x1eIssueSessionJwtByUserIdRequest\x12\x1f\n" +
 	"\auser_id\x18\x01 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\x06userId\x12%\n" +
 	"\n" +
-	"channel_id\x18\x02 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\tchannelId\x12\xe8\x01\n" +
+	"channel_id\x18\x02 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\tchannelId\x12\x9c\x02\n" +
 	"\n" +
-	"expiration\x18\x03 \x01(\v2\x19.google.protobuf.DurationB\xac\x01\xbaH\xa8\x01\xba\x01M\n" +
-	"\fduration.gte\x12$expiration must be at least 1 minute\x1a\x17this >= duration('60s')\xba\x01U\n" +
-	"\fduration.lte\x12'expiration must be no more than 30 days\x1a\x1cthis <= duration('2592000s')R\n" +
+	"expiration\x18\x03 \x01(\v2\x19.google.protobuf.DurationB\xe0\x01\xbaH\xdc\x01\xba\x01g\n" +
+	"\fduration.gte\x12$expiration must be at least 1 minute\x1a1this == duration('0s') || this >= duration('60s')\xba\x01o\n" +
+	"\fduration.lte\x12'expiration must be no more than 30 days\x1a6this == duration('0s') || this <= duration('2592000s')R\n" +
 	"expiration\"{\n" +
 	"\x1dIssueSessionJwtByUserIdResult\x12\x1f\n" +
 	"\vsession_jwt\x18\x01 \x01(\tR\n" +

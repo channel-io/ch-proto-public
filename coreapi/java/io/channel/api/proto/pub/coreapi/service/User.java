@@ -292,38 +292,39 @@ public final class User extends com.google.protobuf.GeneratedFile {
       "592000s\')R\nexpiration\"s\n\025IssueSessionJwt" +
       "Result\022\037\n\013session_jwt\030\001 \001(\tR\nsessionJwt\022" +
       "9\n\nexpires_at\030\002 \001(\0132\032.google.protobuf.Ti" +
-      "mestampR\texpiresAt\"\323\002\n\036IssueSessionJwtBy" +
+      "mestampR\texpiresAt\"\207\003\n\036IssueSessionJwtBy" +
       "UserIdRequest\022\037\n\007user_id\030\001 \001(\tB\006\272H\003\310\001\001R\006" +
       "userId\022%\n\nchannel_id\030\002 \001(\tB\006\272H\003\310\001\001R\tchan" +
-      "nelId\022\350\001\n\nexpiration\030\003 \001(\0132\031.google.prot" +
-      "obuf.DurationB\254\001\272H\250\001\272\001M\n\014duration.gte\022$e" +
-      "xpiration must be at least 1 minute\032\027thi" +
-      "s >= duration(\'60s\')\272\001U\n\014duration.lte\022\'e" +
-      "xpiration must be no more than 30 days\032\034" +
-      "this <= duration(\'2592000s\')R\nexpiration" +
-      "\"{\n\035IssueSessionJwtByUserIdResult\022\037\n\013ses" +
-      "sion_jwt\030\001 \001(\tR\nsessionJwt\0229\n\nexpires_at" +
-      "\030\002 \001(\0132\032.google.protobuf.TimestampR\texpi" +
-      "resAt\"_\n\025IssueUserTokenRequest\022\037\n\007user_i" +
-      "d\030\001 \001(\tB\006\272H\003\310\001\001R\006userId\022%\n\nchannel_id\030\002 " +
-      "\001(\tB\006\272H\003\310\001\001R\tchannelId\"g\n\024IssueUserToken" +
-      "Result\022\024\n\005token\030\001 \001(\tR\005token\0229\n\ndisable_" +
-      "at\030\002 \001(\0132\032.google.protobuf.TimestampR\tdi" +
-      "sableAt\"\304\001\n\037IssueUserTokenByMemberIdRequ" +
-      "est\022z\n\tmember_id\030\001 \001(\tB]\272HZr\0072\005^\\S*$\272\001K\n" +
-      "\rstring.maxLen\022(value must be no more th" +
-      "an 64 characters\032\020size(this) <= 64\310\001\001R\010m" +
-      "emberId\022%\n\nchannel_id\030\002 \001(\tB\006\272H\003\310\001\001R\tcha" +
-      "nnelId\"q\n\036IssueUserTokenByMemberIdResult" +
-      "\022\024\n\005token\030\001 \001(\tR\005token\0229\n\ndisable_at\030\002 \001" +
-      "(\0132\032.google.protobuf.TimestampR\tdisableA" +
-      "t\"Z\n\020TouchUserRequest\022\037\n\007user_id\030\001 \001(\tB\006" +
-      "\272H\003\310\001\001R\006userId\022%\n\nchannel_id\030\002 \001(\tB\006\272H\003\310" +
-      "\001\001R\tchannelId\":\n\017TouchUserResult\022\'\n\004user" +
-      "\030\001 \001(\0132\023.coreapi.model.UserR\004userBf\n(io." +
-      "channel.api.proto.pub.coreapi.serviceP\001Z" +
-      "8github.com/channel-io/ch-proto-public/c" +
-      "oreapi/go/serviceb\006proto3"
+      "nelId\022\234\002\n\nexpiration\030\003 \001(\0132\031.google.prot" +
+      "obuf.DurationB\340\001\272H\334\001\272\001g\n\014duration.gte\022$e" +
+      "xpiration must be at least 1 minute\0321thi" +
+      "s == duration(\'0s\') || this >= duration(" +
+      "\'60s\')\272\001o\n\014duration.lte\022\'expiration must" +
+      " be no more than 30 days\0326this == durati" +
+      "on(\'0s\') || this <= duration(\'2592000s\')" +
+      "R\nexpiration\"{\n\035IssueSessionJwtByUserIdR" +
+      "esult\022\037\n\013session_jwt\030\001 \001(\tR\nsessionJwt\0229" +
+      "\n\nexpires_at\030\002 \001(\0132\032.google.protobuf.Tim" +
+      "estampR\texpiresAt\"_\n\025IssueUserTokenReque" +
+      "st\022\037\n\007user_id\030\001 \001(\tB\006\272H\003\310\001\001R\006userId\022%\n\nc" +
+      "hannel_id\030\002 \001(\tB\006\272H\003\310\001\001R\tchannelId\"g\n\024Is" +
+      "sueUserTokenResult\022\024\n\005token\030\001 \001(\tR\005token" +
+      "\0229\n\ndisable_at\030\002 \001(\0132\032.google.protobuf.T" +
+      "imestampR\tdisableAt\"\304\001\n\037IssueUserTokenBy" +
+      "MemberIdRequest\022z\n\tmember_id\030\001 \001(\tB]\272HZr" +
+      "\0072\005^\\S*$\272\001K\n\rstring.maxLen\022(value must b" +
+      "e no more than 64 characters\032\020size(this)" +
+      " <= 64\310\001\001R\010memberId\022%\n\nchannel_id\030\002 \001(\tB" +
+      "\006\272H\003\310\001\001R\tchannelId\"q\n\036IssueUserTokenByMe" +
+      "mberIdResult\022\024\n\005token\030\001 \001(\tR\005token\0229\n\ndi" +
+      "sable_at\030\002 \001(\0132\032.google.protobuf.Timesta" +
+      "mpR\tdisableAt\"Z\n\020TouchUserRequest\022\037\n\007use" +
+      "r_id\030\001 \001(\tB\006\272H\003\310\001\001R\006userId\022%\n\nchannel_id" +
+      "\030\002 \001(\tB\006\272H\003\310\001\001R\tchannelId\":\n\017TouchUserRe" +
+      "sult\022\'\n\004user\030\001 \001(\0132\023.coreapi.model.UserR" +
+      "\004userBf\n(io.channel.api.proto.pub.coreap" +
+      "i.serviceP\001Z8github.com/channel-io/ch-pr" +
+      "oto-public/coreapi/go/serviceb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -374,6 +374,7 @@ message IssueSessionJwtResult {
 //
 // The expiration duration must be between 1 minute and 30 days.
 // Defaults to 1 minute if unset.
+// A zero duration is also accepted for compatibility and does not use the default.
 message IssueSessionJwtByUserIdRequest {
   // User ID to issue a token for.
   string user_id = 1 [(buf.validate.field).required = true];
@@ -388,12 +389,12 @@ message IssueSessionJwtByUserIdRequest {
     (buf.validate.field).cel = {
       id: "duration.gte"
       message: "expiration must be at least 1 minute"
-      expression: "this >= duration('60s')"
+      expression: "this == duration('0s') || this >= duration('60s')"
     },
     (buf.validate.field).cel = {
       id: "duration.lte"
       message: "expiration must be no more than 30 days"
-      expression: "this <= duration('2592000s')"
+      expression: "this == duration('0s') || this <= duration('2592000s')"
     }
   ];
 }
