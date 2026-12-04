@@ -1287,6 +1287,15 @@ var coreAPIFieldNames = map[string]map[string]fieldName{
 	"coreapi.service.InviteManagersToUserChatResult": {
 		"user_chat": {jsonName: "userChat", messageFullName: "coreapi.model.UserChat"},
 	},
+	"coreapi.service.IssueSessionJwtByUserIdRequest": {
+		"user_id":    {jsonName: "userId"},
+		"channel_id": {jsonName: "channelId"},
+		"expiration": {jsonName: "expiration"},
+	},
+	"coreapi.service.IssueSessionJwtByUserIdResult": {
+		"session_jwt": {jsonName: "sessionJwt"},
+		"expires_at":  {jsonName: "expiresAt"},
+	},
 	"coreapi.service.IssueSessionJwtRequest": {
 		"member_id":  {jsonName: "memberId"},
 		"channel_id": {jsonName: "channelId"},
