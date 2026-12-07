@@ -62,7 +62,7 @@ jobs:
 
       - name: Check generated Go code is up to date
         run: |
-          if ! git diff --exit-code coreapi/go/; then
+          if ! git diff --exit-code coreapi/go/ openapi/go/; then
             echo ""
             echo "Generated Go code is out of date."
             echo "Run 'make generate' and commit the result."

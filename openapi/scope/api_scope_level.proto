@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package openapi.scope;
+
+option go_package = "github.com/channel-io/ch-proto-public/openapi/go/scope";
+option java_multiple_files = true;
+option java_package = "io.channel.api.proto.pub.openapi.scope";
+
+// Access level for an Open API scope category.
+enum ApiScopeLevel {
+  // Proto default only. Not an assignable level.
+  API_SCOPE_LEVEL_UNSPECIFIED = 0;
+
+  // No access ("none").
+  API_SCOPE_LEVEL_NONE = 1;
+  // Read-only access ("readOnly").
+  API_SCOPE_LEVEL_READ_ONLY = 2;
+  // Read-write access ("readWrite").
+  API_SCOPE_LEVEL_READ_WRITE = 3;
+}

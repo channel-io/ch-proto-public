@@ -1,0 +1,44 @@
+syntax = "proto3";
+
+package openapi.scope;
+
+option go_package = "github.com/channel-io/ch-proto-public/openapi/go/scope";
+option java_multiple_files = true;
+option java_package = "io.channel.api.proto.pub.openapi.scope";
+
+// Functional group defined by an Open API tag.
+enum ApiScopeCategory {
+  // Proto default only. Not an assignable category.
+  API_SCOPE_CATEGORY_UNSPECIFIED = 0;
+
+  // Announcement tag.
+  API_SCOPE_CATEGORY_ANNOUNCEMENT = 1;
+  // Bot tag.
+  API_SCOPE_CATEGORY_BOT = 2;
+  // Campaign tag.
+  API_SCOPE_CATEGORY_CAMPAIGN = 3;
+  // Channel tag.
+  API_SCOPE_CATEGORY_CHANNEL = 4;
+  // ChatTag tag.
+  API_SCOPE_CATEGORY_CHATTAG = 5;
+  // Event tag.
+  API_SCOPE_CATEGORY_EVENT = 6;
+  // Group tag.
+  API_SCOPE_CATEGORY_GROUP = 7;
+  // Manager tag.
+  API_SCOPE_CATEGORY_MANAGER = 8;
+  // Meet tag.
+  API_SCOPE_CATEGORY_MEET = 9;
+  // OneTimeMsg tag.
+  API_SCOPE_CATEGORY_ONETIMEMSG = 10;
+  // Plugin tag.
+  API_SCOPE_CATEGORY_PLUGIN = 11;
+  // Redirection tag.
+  API_SCOPE_CATEGORY_REDIRECTION = 12;
+  // User tag.
+  API_SCOPE_CATEGORY_USER = 13;
+  // UserChat tag.
+  API_SCOPE_CATEGORY_USERCHAT = 14;
+  // Webhook tag.
+  API_SCOPE_CATEGORY_WEBHOOK = 15;
+}
