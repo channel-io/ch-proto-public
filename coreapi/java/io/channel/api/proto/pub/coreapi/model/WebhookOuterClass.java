@@ -58,7 +58,7 @@ public final class WebhookOuterClass extends com.google.protobuf.GeneratedFile {
       "scopes\022\'\n\013api_version\030\010 \001(\tB\006\272H\003\310\001\001R\napi" +
       "Version\022B\n\017last_blocked_at\030\t \001(\0132\032.googl" +
       "e.protobuf.TimestampR\rlastBlockedAt\022 \n\007b" +
-      "locked\030\n \001(\010B\006\272H\003\310\001\001R\007blocked*\237\003\n\014Webhoo" +
+      "locked\030\n \001(\010B\006\272H\003\310\001\001R\007blocked*\302\003\n\014Webhoo" +
       "kScope\022\035\n\031WEBHOOK_SCOPE_UNSPECIFIED\020\000\022\"\n" +
       "\036WEBHOOK_SCOPE_USER_CHAT_OPENED\020\001\022+\n\'WEB" +
       "HOOK_SCOPE_MESSAGE_CREATED_USER_CHAT\020\002\022+" +
@@ -69,9 +69,10 @@ public final class WebhookOuterClass extends com.google.protobuf.GeneratedFile {
       "\020\006\022)\n%WEBHOOK_SCOPE_MEMBER_UPSERTED_CONT" +
       "ACT\020\007\022.\n*WEBHOOK_SCOPE_MEMBER_UPSERTED_S" +
       "UBSCRIPTION\020\010\022 \n\034WEBHOOK_SCOPE_MEMBER_DE" +
-      "LETED\020\tBb\n&io.channel.api.proto.pub.core" +
-      "api.modelP\001Z6github.com/channel-io/ch-pr" +
-      "oto-public/coreapi/go/modelb\006proto3"
+      "LETED\020\t\022!\n\035WEBHOOK_SCOPE_MEET_ENDED_CALL" +
+      "\020\nBb\n&io.channel.api.proto.pub.coreapi.m" +
+      "odelP\001Z6github.com/channel-io/ch-proto-p" +
+      "ublic/coreapi/go/modelb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

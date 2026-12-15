@@ -47,21 +47,24 @@ const (
 	WebhookScope_WEBHOOK_SCOPE_MEMBER_UPSERTED_SUBSCRIPTION WebhookScope = 8
 	// Triggered when a member is deleted.
 	WebhookScope_WEBHOOK_SCOPE_MEMBER_DELETED WebhookScope = 9
+	// Triggered when a call in a user chat ends, including missed calls.
+	WebhookScope_WEBHOOK_SCOPE_MEET_ENDED_CALL WebhookScope = 10
 )
 
 // Enum value maps for WebhookScope.
 var (
 	WebhookScope_name = map[int32]string{
-		0: "WEBHOOK_SCOPE_UNSPECIFIED",
-		1: "WEBHOOK_SCOPE_USER_CHAT_OPENED",
-		2: "WEBHOOK_SCOPE_MESSAGE_CREATED_USER_CHAT",
-		3: "WEBHOOK_SCOPE_MESSAGE_CREATED_TEAM_CHAT",
-		4: "WEBHOOK_SCOPE_LEAD_UPSERTED_CONTACT",
-		5: "WEBHOOK_SCOPE_LEAD_UPSERTED_SUBSCRIPTION",
-		6: "WEBHOOK_SCOPE_LEAD_DELETED",
-		7: "WEBHOOK_SCOPE_MEMBER_UPSERTED_CONTACT",
-		8: "WEBHOOK_SCOPE_MEMBER_UPSERTED_SUBSCRIPTION",
-		9: "WEBHOOK_SCOPE_MEMBER_DELETED",
+		0:  "WEBHOOK_SCOPE_UNSPECIFIED",
+		1:  "WEBHOOK_SCOPE_USER_CHAT_OPENED",
+		2:  "WEBHOOK_SCOPE_MESSAGE_CREATED_USER_CHAT",
+		3:  "WEBHOOK_SCOPE_MESSAGE_CREATED_TEAM_CHAT",
+		4:  "WEBHOOK_SCOPE_LEAD_UPSERTED_CONTACT",
+		5:  "WEBHOOK_SCOPE_LEAD_UPSERTED_SUBSCRIPTION",
+		6:  "WEBHOOK_SCOPE_LEAD_DELETED",
+		7:  "WEBHOOK_SCOPE_MEMBER_UPSERTED_CONTACT",
+		8:  "WEBHOOK_SCOPE_MEMBER_UPSERTED_SUBSCRIPTION",
+		9:  "WEBHOOK_SCOPE_MEMBER_DELETED",
+		10: "WEBHOOK_SCOPE_MEET_ENDED_CALL",
 	}
 	WebhookScope_value = map[string]int32{
 		"WEBHOOK_SCOPE_UNSPECIFIED":                  0,
@@ -74,6 +77,7 @@ var (
 		"WEBHOOK_SCOPE_MEMBER_UPSERTED_CONTACT":      7,
 		"WEBHOOK_SCOPE_MEMBER_UPSERTED_SUBSCRIPTION": 8,
 		"WEBHOOK_SCOPE_MEMBER_DELETED":               9,
+		"WEBHOOK_SCOPE_MEET_ENDED_CALL":              10,
 	}
 )
 
@@ -288,7 +292,7 @@ const file_coreapi_model_webhook_proto_rawDesc = "" +
 	"apiVersion\x12B\n" +
 	"\x0flast_blocked_at\x18\t \x01(\v2\x1a.google.protobuf.TimestampR\rlastBlockedAt\x12 \n" +
 	"\ablocked\x18\n" +
-	" \x01(\bB\x06\xbaH\x03\xc8\x01\x01R\ablocked*\x9f\x03\n" +
+	" \x01(\bB\x06\xbaH\x03\xc8\x01\x01R\ablocked*\xc2\x03\n" +
 	"\fWebhookScope\x12\x1d\n" +
 	"\x19WEBHOOK_SCOPE_UNSPECIFIED\x10\x00\x12\"\n" +
 	"\x1eWEBHOOK_SCOPE_USER_CHAT_OPENED\x10\x01\x12+\n" +
@@ -299,7 +303,9 @@ const file_coreapi_model_webhook_proto_rawDesc = "" +
 	"\x1aWEBHOOK_SCOPE_LEAD_DELETED\x10\x06\x12)\n" +
 	"%WEBHOOK_SCOPE_MEMBER_UPSERTED_CONTACT\x10\a\x12.\n" +
 	"*WEBHOOK_SCOPE_MEMBER_UPSERTED_SUBSCRIPTION\x10\b\x12 \n" +
-	"\x1cWEBHOOK_SCOPE_MEMBER_DELETED\x10\tBb\n" +
+	"\x1cWEBHOOK_SCOPE_MEMBER_DELETED\x10\t\x12!\n" +
+	"\x1dWEBHOOK_SCOPE_MEET_ENDED_CALL\x10\n" +
+	"Bb\n" +
 	"&io.channel.api.proto.pub.coreapi.modelP\x01Z6github.com/channel-io/ch-proto-public/coreapi/go/modelb\x06proto3"
 
 var (
