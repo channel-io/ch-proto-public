@@ -2194,7 +2194,7 @@ type PatchUserChatRequest_PatchUserChatBody struct {
 	// User chat classification tags to replace the current set.
 	//
 	// +kubebuilder:validation:Nullable
-	// +kubebuilder:validation:MaxItems=8
+	// +kubebuilder:validation:MaxItems=20
 	Tags []string `protobuf:"bytes,2,rep,name=tags,proto3" json:"tags,omitempty"`
 	// Custom key-value profile data for the chat.
 	// Keys are always strings; values may be any JSON type.
@@ -2334,7 +2334,7 @@ const file_coreapi_service_user_chat_proto_rawDesc = "" +
 	"channel_id\x18\x01 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\tchannelId\x12\x1f\n" +
 	"\auser_id\x18\x02 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\x06userId\"L\n" +
 	"\x14CreateUserChatResult\x124\n" +
-	"\tuser_chat\x18\x01 \x01(\v2\x17.coreapi.model.UserChatR\buserChat\"\x97\x05\n" +
+	"\tuser_chat\x18\x01 \x01(\v2\x17.coreapi.model.UserChatR\buserChat\"\x99\x05\n" +
 	"\x14PatchUserChatRequest\x12(\n" +
 	"\fuser_chat_id\x18\x01 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\n" +
 	"userChatId\x12%\n" +
@@ -2343,12 +2343,12 @@ const file_coreapi_service_user_chat_proto_rawDesc = "" +
 	"\x04body\x18\x03 \x01(\v27.coreapi.service.PatchUserChatRequest.PatchUserChatBodyB\x06\xbaH\x03\xc8\x01\x01R\x04body\x12\x9e\x01\n" +
 	"\vupdate_mask\x18\x04 \x01(\v2\x1a.google.protobuf.FieldMaskBa\xbaH^\xba\x01X\n" +
 	"\x14field_mask.non_empty\x12*update_mask must contain at least one path\x1a\x14size(this.paths) > 0\xc8\x01\x01R\n" +
-	"updateMask\x1a\xb7\x02\n" +
+	"updateMask\x1a\xb9\x02\n" +
 	"\x11PatchUserChatBody\x12\x85\x01\n" +
 	"\vdescription\x18\x01 \x01(\tBc\xbaH`\xba\x01]\n" +
-	"\rstring.maxLen\x12*value must be no more than 1000 characters\x1a this == '' || size(this) <= 1000R\vdescription\x12g\n" +
-	"\x04tags\x18\x02 \x03(\tBS\xbaHP\xba\x01M\n" +
-	"\x11repeated.maxItems\x12'value must contain no more than 8 items\x1a\x0fsize(this) <= 8R\x04tags\x121\n" +
+	"\rstring.maxLen\x12*value must be no more than 1000 characters\x1a this == '' || size(this) <= 1000R\vdescription\x12i\n" +
+	"\x04tags\x18\x02 \x03(\tBU\xbaHR\xba\x01O\n" +
+	"\x11repeated.maxItems\x12(value must contain no more than 20 items\x1a\x10size(this) <= 20R\x04tags\x121\n" +
 	"\aprofile\x18\x03 \x01(\v2\x17.google.protobuf.StructR\aprofile\"K\n" +
 	"\x13PatchUserChatResult\x124\n" +
 	"\tuser_chat\x18\x01 \x01(\v2\x17.coreapi.model.UserChatR\buserChat\"h\n" +
