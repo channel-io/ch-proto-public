@@ -946,7 +946,7 @@ private static final long serialVersionUID = 0L;
    * Classification tags attached to this chat for filtering and reporting.
    *
    * +kubebuilder:validation:MinItems=1
-   * +kubebuilder:validation:MaxItems=8
+   * +kubebuilder:validation:MaxItems=20
    * +kubebuilder:example=["order-inquiry","premium"]
    * </pre>
    *
@@ -962,7 +962,7 @@ private static final long serialVersionUID = 0L;
    * Classification tags attached to this chat for filtering and reporting.
    *
    * +kubebuilder:validation:MinItems=1
-   * +kubebuilder:validation:MaxItems=8
+   * +kubebuilder:validation:MaxItems=20
    * +kubebuilder:example=["order-inquiry","premium"]
    * </pre>
    *
@@ -977,7 +977,7 @@ private static final long serialVersionUID = 0L;
    * Classification tags attached to this chat for filtering and reporting.
    *
    * +kubebuilder:validation:MinItems=1
-   * +kubebuilder:validation:MaxItems=8
+   * +kubebuilder:validation:MaxItems=20
    * +kubebuilder:example=["order-inquiry","premium"]
    * </pre>
    *
@@ -993,7 +993,7 @@ private static final long serialVersionUID = 0L;
    * Classification tags attached to this chat for filtering and reporting.
    *
    * +kubebuilder:validation:MinItems=1
-   * +kubebuilder:validation:MaxItems=8
+   * +kubebuilder:validation:MaxItems=20
    * +kubebuilder:example=["order-inquiry","premium"]
    * </pre>
    *
@@ -5552,7 +5552,7 @@ private static final long serialVersionUID = 0L;
      * Classification tags attached to this chat for filtering and reporting.
      *
      * +kubebuilder:validation:MinItems=1
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * +kubebuilder:example=["order-inquiry","premium"]
      * </pre>
      *
@@ -5569,7 +5569,7 @@ private static final long serialVersionUID = 0L;
      * Classification tags attached to this chat for filtering and reporting.
      *
      * +kubebuilder:validation:MinItems=1
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * +kubebuilder:example=["order-inquiry","premium"]
      * </pre>
      *
@@ -5584,7 +5584,7 @@ private static final long serialVersionUID = 0L;
      * Classification tags attached to this chat for filtering and reporting.
      *
      * +kubebuilder:validation:MinItems=1
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * +kubebuilder:example=["order-inquiry","premium"]
      * </pre>
      *
@@ -5600,7 +5600,7 @@ private static final long serialVersionUID = 0L;
      * Classification tags attached to this chat for filtering and reporting.
      *
      * +kubebuilder:validation:MinItems=1
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * +kubebuilder:example=["order-inquiry","premium"]
      * </pre>
      *
@@ -5617,7 +5617,7 @@ private static final long serialVersionUID = 0L;
      * Classification tags attached to this chat for filtering and reporting.
      *
      * +kubebuilder:validation:MinItems=1
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * +kubebuilder:example=["order-inquiry","premium"]
      * </pre>
      *
@@ -5640,7 +5640,7 @@ private static final long serialVersionUID = 0L;
      * Classification tags attached to this chat for filtering and reporting.
      *
      * +kubebuilder:validation:MinItems=1
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * +kubebuilder:example=["order-inquiry","premium"]
      * </pre>
      *
@@ -5662,7 +5662,7 @@ private static final long serialVersionUID = 0L;
      * Classification tags attached to this chat for filtering and reporting.
      *
      * +kubebuilder:validation:MinItems=1
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * +kubebuilder:example=["order-inquiry","premium"]
      * </pre>
      *
@@ -5684,7 +5684,7 @@ private static final long serialVersionUID = 0L;
      * Classification tags attached to this chat for filtering and reporting.
      *
      * +kubebuilder:validation:MinItems=1
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * +kubebuilder:example=["order-inquiry","premium"]
      * </pre>
      *
@@ -5703,7 +5703,7 @@ private static final long serialVersionUID = 0L;
      * Classification tags attached to this chat for filtering and reporting.
      *
      * +kubebuilder:validation:MinItems=1
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * +kubebuilder:example=["order-inquiry","premium"]
      * </pre>
      *

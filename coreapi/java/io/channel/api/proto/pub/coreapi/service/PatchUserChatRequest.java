@@ -93,7 +93,7 @@ private static final long serialVersionUID = 0L;
      * User chat classification tags to replace the current set.
      *
      * +kubebuilder:validation:Nullable
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * </pre>
      *
      * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -106,7 +106,7 @@ private static final long serialVersionUID = 0L;
      * User chat classification tags to replace the current set.
      *
      * +kubebuilder:validation:Nullable
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * </pre>
      *
      * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -118,7 +118,7 @@ private static final long serialVersionUID = 0L;
      * User chat classification tags to replace the current set.
      *
      * +kubebuilder:validation:Nullable
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * </pre>
      *
      * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -131,7 +131,7 @@ private static final long serialVersionUID = 0L;
      * User chat classification tags to replace the current set.
      *
      * +kubebuilder:validation:Nullable
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * </pre>
      *
      * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -285,7 +285,7 @@ private static final long serialVersionUID = 0L;
      * User chat classification tags to replace the current set.
      *
      * +kubebuilder:validation:Nullable
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * </pre>
      *
      * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -300,7 +300,7 @@ private static final long serialVersionUID = 0L;
      * User chat classification tags to replace the current set.
      *
      * +kubebuilder:validation:Nullable
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * </pre>
      *
      * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -314,7 +314,7 @@ private static final long serialVersionUID = 0L;
      * User chat classification tags to replace the current set.
      *
      * +kubebuilder:validation:Nullable
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * </pre>
      *
      * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -329,7 +329,7 @@ private static final long serialVersionUID = 0L;
      * User chat classification tags to replace the current set.
      *
      * +kubebuilder:validation:Nullable
-     * +kubebuilder:validation:MaxItems=8
+     * +kubebuilder:validation:MaxItems=20
      * </pre>
      *
      * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -889,7 +889,7 @@ private static final long serialVersionUID = 0L;
        * User chat classification tags to replace the current set.
        *
        * +kubebuilder:validation:Nullable
-       * +kubebuilder:validation:MaxItems=8
+       * +kubebuilder:validation:MaxItems=20
        * </pre>
        *
        * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -905,7 +905,7 @@ private static final long serialVersionUID = 0L;
        * User chat classification tags to replace the current set.
        *
        * +kubebuilder:validation:Nullable
-       * +kubebuilder:validation:MaxItems=8
+       * +kubebuilder:validation:MaxItems=20
        * </pre>
        *
        * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -919,7 +919,7 @@ private static final long serialVersionUID = 0L;
        * User chat classification tags to replace the current set.
        *
        * +kubebuilder:validation:Nullable
-       * +kubebuilder:validation:MaxItems=8
+       * +kubebuilder:validation:MaxItems=20
        * </pre>
        *
        * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -934,7 +934,7 @@ private static final long serialVersionUID = 0L;
        * User chat classification tags to replace the current set.
        *
        * +kubebuilder:validation:Nullable
-       * +kubebuilder:validation:MaxItems=8
+       * +kubebuilder:validation:MaxItems=20
        * </pre>
        *
        * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -950,7 +950,7 @@ private static final long serialVersionUID = 0L;
        * User chat classification tags to replace the current set.
        *
        * +kubebuilder:validation:Nullable
-       * +kubebuilder:validation:MaxItems=8
+       * +kubebuilder:validation:MaxItems=20
        * </pre>
        *
        * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -972,7 +972,7 @@ private static final long serialVersionUID = 0L;
        * User chat classification tags to replace the current set.
        *
        * +kubebuilder:validation:Nullable
-       * +kubebuilder:validation:MaxItems=8
+       * +kubebuilder:validation:MaxItems=20
        * </pre>
        *
        * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -993,7 +993,7 @@ private static final long serialVersionUID = 0L;
        * User chat classification tags to replace the current set.
        *
        * +kubebuilder:validation:Nullable
-       * +kubebuilder:validation:MaxItems=8
+       * +kubebuilder:validation:MaxItems=20
        * </pre>
        *
        * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -1014,7 +1014,7 @@ private static final long serialVersionUID = 0L;
        * User chat classification tags to replace the current set.
        *
        * +kubebuilder:validation:Nullable
-       * +kubebuilder:validation:MaxItems=8
+       * +kubebuilder:validation:MaxItems=20
        * </pre>
        *
        * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
@@ -1032,7 +1032,7 @@ private static final long serialVersionUID = 0L;
        * User chat classification tags to replace the current set.
        *
        * +kubebuilder:validation:Nullable
-       * +kubebuilder:validation:MaxItems=8
+       * +kubebuilder:validation:MaxItems=20
        * </pre>
        *
        * <code>repeated string tags = 2 [json_name = "tags", (.buf.validate.field) = { ... }</code>
