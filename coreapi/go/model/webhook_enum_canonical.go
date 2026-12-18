@@ -11,6 +11,8 @@ func (x WebhookScope) GetString() string {
 		return "leadUpsertedContact"
 	case WebhookScope_WEBHOOK_SCOPE_LEAD_UPSERTED_SUBSCRIPTION:
 		return "leadUpsertedSubscription"
+	case WebhookScope_WEBHOOK_SCOPE_MEET_ENDED_CALL:
+		return "meetEndedCall"
 	case WebhookScope_WEBHOOK_SCOPE_MEMBER_DELETED:
 		return "memberDeleted"
 	case WebhookScope_WEBHOOK_SCOPE_MEMBER_UPSERTED_CONTACT:
@@ -37,6 +39,8 @@ func WebhookScopeForString(value string) WebhookScope {
 		return WebhookScope_WEBHOOK_SCOPE_LEAD_UPSERTED_CONTACT
 	case "leadUpsertedSubscription":
 		return WebhookScope_WEBHOOK_SCOPE_LEAD_UPSERTED_SUBSCRIPTION
+	case "meetEndedCall":
+		return WebhookScope_WEBHOOK_SCOPE_MEET_ENDED_CALL
 	case "memberDeleted":
 		return WebhookScope_WEBHOOK_SCOPE_MEMBER_DELETED
 	case "memberUpsertedContact":
