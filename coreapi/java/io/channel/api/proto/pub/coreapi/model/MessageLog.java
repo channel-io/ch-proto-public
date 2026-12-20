@@ -411,6 +411,22 @@ private static final long serialVersionUID = 0L;
      * <code>MESSAGE_LOG_ACTION_FALLBACK_CALL = 42;</code>
      */
     MESSAGE_LOG_ACTION_FALLBACK_CALL(42),
+    /**
+     * <pre>
+     * A callback was registered for the user.
+     * </pre>
+     *
+     * <code>MESSAGE_LOG_ACTION_REGISTER_CALLBACK = 43;</code>
+     */
+    MESSAGE_LOG_ACTION_REGISTER_CALLBACK(43),
+    /**
+     * <pre>
+     * The user's callback was closed.
+     * </pre>
+     *
+     * <code>MESSAGE_LOG_ACTION_CLOSE_CALLBACK = 44;</code>
+     */
+    MESSAGE_LOG_ACTION_CLOSE_CALLBACK(44),
     UNRECOGNIZED(-1),
     ;
 
@@ -767,6 +783,22 @@ private static final long serialVersionUID = 0L;
      * <code>MESSAGE_LOG_ACTION_FALLBACK_CALL = 42;</code>
      */
     public static final int MESSAGE_LOG_ACTION_FALLBACK_CALL_VALUE = 42;
+    /**
+     * <pre>
+     * A callback was registered for the user.
+     * </pre>
+     *
+     * <code>MESSAGE_LOG_ACTION_REGISTER_CALLBACK = 43;</code>
+     */
+    public static final int MESSAGE_LOG_ACTION_REGISTER_CALLBACK_VALUE = 43;
+    /**
+     * <pre>
+     * The user's callback was closed.
+     * </pre>
+     *
+     * <code>MESSAGE_LOG_ACTION_CLOSE_CALLBACK = 44;</code>
+     */
+    public static final int MESSAGE_LOG_ACTION_CLOSE_CALLBACK_VALUE = 44;
 
 
     public final int getNumber() {
@@ -836,6 +868,8 @@ private static final long serialVersionUID = 0L;
         case 40: return MESSAGE_LOG_ACTION_APPLY_RULES;
         case 41: return MESSAGE_LOG_ACTION_CANCEL_ALF_BY_USER;
         case 42: return MESSAGE_LOG_ACTION_FALLBACK_CALL;
+        case 43: return MESSAGE_LOG_ACTION_REGISTER_CALLBACK;
+        case 44: return MESSAGE_LOG_ACTION_CLOSE_CALLBACK;
         default: return null;
       }
     }
