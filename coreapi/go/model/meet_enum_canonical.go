@@ -29,8 +29,12 @@ func CallDirectionForString(value string) CallDirection {
 // GetString returns the canonical string for CallState.
 func (x CallState) GetString() string {
 	switch x {
+	case CallState_CALL_STATE_ENDED:
+		return "ended"
 	case CallState_CALL_STATE_ENGAGED:
 		return "engaged"
+	case CallState_CALL_STATE_MISSED:
+		return "missed"
 	case CallState_CALL_STATE_WAITING:
 		return "waiting"
 	default:
@@ -41,8 +45,12 @@ func (x CallState) GetString() string {
 // CallStateForString returns the CallState enum for the given canonical string.
 func CallStateForString(value string) CallState {
 	switch value {
+	case "ended":
+		return CallState_CALL_STATE_ENDED
 	case "engaged":
 		return CallState_CALL_STATE_ENGAGED
+	case "missed":
+		return CallState_CALL_STATE_MISSED
 	case "waiting":
 		return CallState_CALL_STATE_WAITING
 	default:

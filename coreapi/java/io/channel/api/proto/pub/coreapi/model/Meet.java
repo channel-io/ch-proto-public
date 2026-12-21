@@ -80,11 +80,13 @@ public final class Meet extends com.google.protobuf.GeneratedFile {
       "H\003\310\001\001R\tupdatedAt*h\n\rCallDirection\022\036\n\032CAL" +
       "L_DIRECTION_UNSPECIFIED\020\000\022\032\n\026CALL_DIRECT" +
       "ION_INBOUND\020\001\022\033\n\027CALL_DIRECTION_OUTBOUND" +
-      "\020\002*W\n\tCallState\022\032\n\026CALL_STATE_UNSPECIFIE" +
-      "D\020\000\022\026\n\022CALL_STATE_WAITING\020\001\022\026\n\022CALL_STAT" +
-      "E_ENGAGED\020\002Bb\n&io.channel.api.proto.pub." +
-      "coreapi.modelP\001Z6github.com/channel-io/c" +
-      "h-proto-public/coreapi/go/modelb\006proto3"
+      "\020\002*\204\001\n\tCallState\022\032\n\026CALL_STATE_UNSPECIFI" +
+      "ED\020\000\022\026\n\022CALL_STATE_WAITING\020\001\022\026\n\022CALL_STA" +
+      "TE_ENGAGED\020\002\022\024\n\020CALL_STATE_ENDED\020\003\022\025\n\021CA" +
+      "LL_STATE_MISSED\020\004Bb\n&io.channel.api.prot" +
+      "o.pub.coreapi.modelP\001Z6github.com/channe" +
+      "l-io/ch-proto-public/coreapi/go/modelb\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -77,7 +77,8 @@ func (CallDirection) EnumDescriptor() ([]byte, []int) {
 }
 
 // Current state of a phone call in its lifecycle. WAITING means the call is ringing
-// or queued and not yet answered; ENGAGED means it is actively connected between participants.
+// or queued and not yet answered; ENGAGED means it is actively connected between participants;
+// ENDED means it finished after being answered; MISSED means it finished without being answered.
 type CallState int32
 
 const (
@@ -87,6 +88,10 @@ const (
 	CallState_CALL_STATE_WAITING CallState = 1
 	// Actively connected between participants.
 	CallState_CALL_STATE_ENGAGED CallState = 2
+	// Finished after being answered.
+	CallState_CALL_STATE_ENDED CallState = 3
+	// Finished without being answered.
+	CallState_CALL_STATE_MISSED CallState = 4
 )
 
 // Enum value maps for CallState.
@@ -95,11 +100,15 @@ var (
 		0: "CALL_STATE_UNSPECIFIED",
 		1: "CALL_STATE_WAITING",
 		2: "CALL_STATE_ENGAGED",
+		3: "CALL_STATE_ENDED",
+		4: "CALL_STATE_MISSED",
 	}
 	CallState_value = map[string]int32{
 		"CALL_STATE_UNSPECIFIED": 0,
 		"CALL_STATE_WAITING":     1,
 		"CALL_STATE_ENGAGED":     2,
+		"CALL_STATE_ENDED":       3,
+		"CALL_STATE_MISSED":      4,
 	}
 )
 
@@ -143,7 +152,7 @@ type CallLog struct {
 	MissedReason MissedReason `protobuf:"varint,2,opt,name=missed_reason,json=missedReason,proto3,enum=coreapi.model.MissedReason" json:"missed_reason,omitempty"`
 	// Whether the call was inbound (received) or outbound (initiated).
 	Direction CallDirection `protobuf:"varint,3,opt,name=direction,proto3,enum=coreapi.model.CallDirection" json:"direction,omitempty"`
-	// Current lifecycle state indicating whether the call is waiting or connected.
+	// Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
 	State CallState `protobuf:"varint,4,opt,name=state,proto3,enum=coreapi.model.CallState" json:"state,omitempty"`
 	// Originating phone number or caller identifier.
 	//
@@ -509,11 +518,13 @@ const file_coreapi_model_meet_proto_rawDesc = "" +
 	"\rCallDirection\x12\x1e\n" +
 	"\x1aCALL_DIRECTION_UNSPECIFIED\x10\x00\x12\x1a\n" +
 	"\x16CALL_DIRECTION_INBOUND\x10\x01\x12\x1b\n" +
-	"\x17CALL_DIRECTION_OUTBOUND\x10\x02*W\n" +
+	"\x17CALL_DIRECTION_OUTBOUND\x10\x02*\x84\x01\n" +
 	"\tCallState\x12\x1a\n" +
 	"\x16CALL_STATE_UNSPECIFIED\x10\x00\x12\x16\n" +
 	"\x12CALL_STATE_WAITING\x10\x01\x12\x16\n" +
-	"\x12CALL_STATE_ENGAGED\x10\x02Bb\n" +
+	"\x12CALL_STATE_ENGAGED\x10\x02\x12\x14\n" +
+	"\x10CALL_STATE_ENDED\x10\x03\x12\x15\n" +
+	"\x11CALL_STATE_MISSED\x10\x04Bb\n" +
 	"&io.channel.api.proto.pub.coreapi.modelP\x01Z6github.com/channel-io/ch-proto-public/coreapi/go/modelb\x06proto3"
 
 var (

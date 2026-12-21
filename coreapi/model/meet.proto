@@ -23,7 +23,8 @@ enum CallDirection {
 }
 
 // Current state of a phone call in its lifecycle. WAITING means the call is ringing
-// or queued and not yet answered; ENGAGED means it is actively connected between participants.
+// or queued and not yet answered; ENGAGED means it is actively connected between participants;
+// ENDED means it finished after being answered; MISSED means it finished without being answered.
 enum CallState {
   // Unspecified or not set.
   CALL_STATE_UNSPECIFIED = 0;
@@ -31,6 +32,10 @@ enum CallState {
   CALL_STATE_WAITING = 1;
   // Actively connected between participants.
   CALL_STATE_ENGAGED = 2;
+  // Finished after being answered.
+  CALL_STATE_ENDED = 3;
+  // Finished without being answered.
+  CALL_STATE_MISSED = 4;
 }
 
 // CallLog represents a record of a phone call associated with a channel.
@@ -50,7 +55,7 @@ message CallLog {
   //
   CallDirection direction = 3;
 
-  // Current lifecycle state indicating whether the call is waiting or connected.
+  // Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
   //
   CallState state = 4;
 

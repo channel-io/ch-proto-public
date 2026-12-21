@@ -78,7 +78,7 @@ public interface CallLogOrBuilder extends
 
   /**
    * <pre>
-   * Current lifecycle state indicating whether the call is waiting or connected.
+   * Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
    * </pre>
    *
    * <code>.coreapi.model.CallState state = 4 [json_name = "state"];</code>
@@ -87,7 +87,7 @@ public interface CallLogOrBuilder extends
   int getStateValue();
   /**
    * <pre>
-   * Current lifecycle state indicating whether the call is waiting or connected.
+   * Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
    * </pre>
    *
    * <code>.coreapi.model.CallState state = 4 [json_name = "state"];</code>

@@ -174,7 +174,7 @@ private static final long serialVersionUID = 0L;
   private int state_ = 0;
   /**
    * <pre>
-   * Current lifecycle state indicating whether the call is waiting or connected.
+   * Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
    * </pre>
    *
    * <code>.coreapi.model.CallState state = 4 [json_name = "state"];</code>
@@ -185,7 +185,7 @@ private static final long serialVersionUID = 0L;
   }
   /**
    * <pre>
-   * Current lifecycle state indicating whether the call is waiting or connected.
+   * Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
    * </pre>
    *
    * <code>.coreapi.model.CallState state = 4 [json_name = "state"];</code>
@@ -1573,7 +1573,7 @@ private static final long serialVersionUID = 0L;
     private int state_ = 0;
     /**
      * <pre>
-     * Current lifecycle state indicating whether the call is waiting or connected.
+     * Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
      * </pre>
      *
      * <code>.coreapi.model.CallState state = 4 [json_name = "state"];</code>
@@ -1584,7 +1584,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Current lifecycle state indicating whether the call is waiting or connected.
+     * Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
      * </pre>
      *
      * <code>.coreapi.model.CallState state = 4 [json_name = "state"];</code>
@@ -1599,7 +1599,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Current lifecycle state indicating whether the call is waiting or connected.
+     * Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
      * </pre>
      *
      * <code>.coreapi.model.CallState state = 4 [json_name = "state"];</code>
@@ -1612,7 +1612,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Current lifecycle state indicating whether the call is waiting or connected.
+     * Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
      * </pre>
      *
      * <code>.coreapi.model.CallState state = 4 [json_name = "state"];</code>
@@ -1629,7 +1629,7 @@ private static final long serialVersionUID = 0L;
     }
     /**
      * <pre>
-     * Current lifecycle state indicating whether the call is waiting or connected.
+     * Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
      * </pre>
      *
      * <code>.coreapi.model.CallState state = 4 [json_name = "state"];</code>
