@@ -119,6 +119,14 @@ public enum MessageOption
    * <code>MESSAGE_OPTION_ALERT_TO_WRITER = 12;</code>
    */
   MESSAGE_OPTION_ALERT_TO_WRITER(12),
+  /**
+   * <pre>
+   * 이 메시지로 ALF를 호출하지 않습니다.
+   * </pre>
+   *
+   * <code>MESSAGE_OPTION_DO_NOT_TRIGGER_ALF = 13;</code>
+   */
+  MESSAGE_OPTION_DO_NOT_TRIGGER_ALF(13),
   UNRECOGNIZED(-1),
   ;
 
@@ -235,6 +243,14 @@ public enum MessageOption
    * <code>MESSAGE_OPTION_ALERT_TO_WRITER = 12;</code>
    */
   public static final int MESSAGE_OPTION_ALERT_TO_WRITER_VALUE = 12;
+  /**
+   * <pre>
+   * 이 메시지로 ALF를 호출하지 않습니다.
+   * </pre>
+   *
+   * <code>MESSAGE_OPTION_DO_NOT_TRIGGER_ALF = 13;</code>
+   */
+  public static final int MESSAGE_OPTION_DO_NOT_TRIGGER_ALF_VALUE = 13;
 
 
   public final int getNumber() {
@@ -274,6 +290,7 @@ public enum MessageOption
       case 10: return MESSAGE_OPTION_SILENT_TO_MANAGER;
       case 11: return MESSAGE_OPTION_SILENT_TO_USER;
       case 12: return MESSAGE_OPTION_ALERT_TO_WRITER;
+      case 13: return MESSAGE_OPTION_DO_NOT_TRIGGER_ALF;
       default: return null;
     }
   }
@@ -341,6 +358,7 @@ public enum MessageOption
       case "doNotPost": return MESSAGE_OPTION_DO_NOT_POST;
       case "doNotSearch": return MESSAGE_OPTION_DO_NOT_SEARCH;
       case "doNotSendApp": return MESSAGE_OPTION_DO_NOT_SEND_APP;
+      case "doNotTriggerAlf": return MESSAGE_OPTION_DO_NOT_TRIGGER_ALF;
       case "doNotUpdateDesk": return MESSAGE_OPTION_DO_NOT_UPDATE_DESK;
       case "immutable": return MESSAGE_OPTION_IMMUTABLE;
       case "private": return MESSAGE_OPTION_PRIVATE;
@@ -362,6 +380,7 @@ public enum MessageOption
       case MESSAGE_OPTION_DO_NOT_POST: return "doNotPost";
       case MESSAGE_OPTION_DO_NOT_SEARCH: return "doNotSearch";
       case MESSAGE_OPTION_DO_NOT_SEND_APP: return "doNotSendApp";
+      case MESSAGE_OPTION_DO_NOT_TRIGGER_ALF: return "doNotTriggerAlf";
       case MESSAGE_OPTION_DO_NOT_UPDATE_DESK: return "doNotUpdateDesk";
       case MESSAGE_OPTION_IMMUTABLE: return "immutable";
       case MESSAGE_OPTION_PRIVATE: return "private";

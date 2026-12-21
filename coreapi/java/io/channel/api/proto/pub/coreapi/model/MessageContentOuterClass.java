@@ -131,7 +131,7 @@ public final class MessageContentOuterClass extends com.google.protobuf.Generate
       "\n\004form\030\006 \001(\0132\027.google.protobuf.StructR\004f" +
       "orm\0226\n\007options\030\007 \003(\0162\034.coreapi.model.Mes" +
       "sageOptionR\007options\022\035\n\nrequest_id\030\010 \001(\tR" +
-      "\trequestId*\310\003\n\rMessageOption\022\036\n\032MESSAGE_" +
+      "\trequestId*\357\003\n\rMessageOption\022\036\n\032MESSAGE_" +
       "OPTION_UNSPECIFIED\020\000\022!\n\035MESSAGE_OPTION_A" +
       "CT_AS_MANAGER\020\001\022%\n!MESSAGE_OPTION_DISPLA" +
       "Y_AS_CHANNEL\020\002\022\036\n\032MESSAGE_OPTION_DO_NOT_" +
@@ -142,10 +142,11 @@ public final class MessageContentOuterClass extends com.google.protobuf.Generate
       "ION_PRIVATE\020\010\022\031\n\025MESSAGE_OPTION_SILENT\020\t" +
       "\022$\n MESSAGE_OPTION_SILENT_TO_MANAGER\020\n\022!" +
       "\n\035MESSAGE_OPTION_SILENT_TO_USER\020\013\022\"\n\036MES" +
-      "SAGE_OPTION_ALERT_TO_WRITER\020\014Bb\n&io.chan" +
-      "nel.api.proto.pub.coreapi.modelP\001Z6githu" +
-      "b.com/channel-io/ch-proto-public/coreapi" +
-      "/go/modelb\006proto3"
+      "SAGE_OPTION_ALERT_TO_WRITER\020\014\022%\n!MESSAGE" +
+      "_OPTION_DO_NOT_TRIGGER_ALF\020\rBb\n&io.chann" +
+      "el.api.proto.pub.coreapi.modelP\001Z6github" +
+      ".com/channel-io/ch-proto-public/coreapi/" +
+      "go/modelb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
