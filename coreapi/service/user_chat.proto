@@ -311,11 +311,11 @@ message PatchUserChatRequest {
     // User chat classification tags to replace the current set.
     //
     // +kubebuilder:validation:Nullable
-    // +kubebuilder:validation:MaxItems=8
+    // +kubebuilder:validation:MaxItems=20
     repeated string tags = 2 [(buf.validate.field).cel = {
       id: "repeated.maxItems"
-      message: "value must contain no more than 8 items"
-      expression: "size(this) <= 8"
+      message: "value must contain no more than 20 items"
+      expression: "size(this) <= 20"
     }];
 
     // Custom key-value profile data for the chat.

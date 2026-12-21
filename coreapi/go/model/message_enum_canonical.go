@@ -147,6 +147,8 @@ func (x MessageLog_MessageLogAction) GetString() string {
 		return "changeScope"
 	case MessageLog_MESSAGE_LOG_ACTION_CLOSE:
 		return "close"
+	case MessageLog_MESSAGE_LOG_ACTION_CLOSE_CALLBACK:
+		return "closeCallback"
 	case MessageLog_MESSAGE_LOG_ACTION_CREATE:
 		return "create"
 	case MessageLog_MESSAGE_LOG_ACTION_END_WORKFLOW:
@@ -181,6 +183,8 @@ func (x MessageLog_MessageLogAction) GetString() string {
 		return "processBranch"
 	case MessageLog_MESSAGE_LOG_ACTION_PROCESS_BY_MISS:
 		return "processByMiss"
+	case MessageLog_MESSAGE_LOG_ACTION_REGISTER_CALLBACK:
+		return "registerCallback"
 	case MessageLog_MESSAGE_LOG_ACTION_REMOVE:
 		return "remove"
 	case MessageLog_MESSAGE_LOG_ACTION_REMOVE_TAGS:
@@ -239,6 +243,8 @@ func MessageLog_MessageLogActionForString(value string) MessageLog_MessageLogAct
 		return MessageLog_MESSAGE_LOG_ACTION_CHANGE_SCOPE
 	case "close":
 		return MessageLog_MESSAGE_LOG_ACTION_CLOSE
+	case "closeCallback":
+		return MessageLog_MESSAGE_LOG_ACTION_CLOSE_CALLBACK
 	case "create":
 		return MessageLog_MESSAGE_LOG_ACTION_CREATE
 	case "endWorkflow":
@@ -273,6 +279,8 @@ func MessageLog_MessageLogActionForString(value string) MessageLog_MessageLogAct
 		return MessageLog_MESSAGE_LOG_ACTION_PROCESS_BRANCH
 	case "processByMiss":
 		return MessageLog_MESSAGE_LOG_ACTION_PROCESS_BY_MISS
+	case "registerCallback":
+		return MessageLog_MESSAGE_LOG_ACTION_REGISTER_CALLBACK
 	case "remove":
 		return MessageLog_MESSAGE_LOG_ACTION_REMOVE
 	case "removeTags":

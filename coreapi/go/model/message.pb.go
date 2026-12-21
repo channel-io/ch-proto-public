@@ -347,6 +347,10 @@ const (
 	MessageLog_MESSAGE_LOG_ACTION_CANCEL_ALF_BY_USER MessageLog_MessageLogAction = 41
 	// The call fell back to an alternative handler.
 	MessageLog_MESSAGE_LOG_ACTION_FALLBACK_CALL MessageLog_MessageLogAction = 42
+	// A callback was registered for the user.
+	MessageLog_MESSAGE_LOG_ACTION_REGISTER_CALLBACK MessageLog_MessageLogAction = 43
+	// The user's callback was closed.
+	MessageLog_MESSAGE_LOG_ACTION_CLOSE_CALLBACK MessageLog_MessageLogAction = 44
 )
 
 // Enum value maps for MessageLog_MessageLogAction.
@@ -395,6 +399,8 @@ var (
 		40: "MESSAGE_LOG_ACTION_APPLY_RULES",
 		41: "MESSAGE_LOG_ACTION_CANCEL_ALF_BY_USER",
 		42: "MESSAGE_LOG_ACTION_FALLBACK_CALL",
+		43: "MESSAGE_LOG_ACTION_REGISTER_CALLBACK",
+		44: "MESSAGE_LOG_ACTION_CLOSE_CALLBACK",
 	}
 	MessageLog_MessageLogAction_value = map[string]int32{
 		"MESSAGE_LOG_ACTION_UNSPECIFIED":               0,
@@ -440,6 +446,8 @@ var (
 		"MESSAGE_LOG_ACTION_APPLY_RULES":               40,
 		"MESSAGE_LOG_ACTION_CANCEL_ALF_BY_USER":        41,
 		"MESSAGE_LOG_ACTION_FALLBACK_CALL":             42,
+		"MESSAGE_LOG_ACTION_REGISTER_CALLBACK":         43,
+		"MESSAGE_LOG_ACTION_CLOSE_CALLBACK":            44,
 	}
 )
 
@@ -2512,14 +2520,14 @@ const file_coreapi_model_message_proto_rawDesc = "" +
 	"replyCount\x124\n" +
 	"\tchat_type\x18\x05 \x01(\x0e2\x17.coreapi.model.ChatTypeR\bchatType\x12\x17\n" +
 	"\achat_id\x18\x06 \x01(\tR\x06chatId\x12&\n" +
-	"\x0froot_message_id\x18\a \x01(\tR\rrootMessageId\"\xc7\r\n" +
+	"\x0froot_message_id\x18\a \x01(\tR\rrootMessageId\"\x98\x0e\n" +
 	"\n" +
 	"MessageLog\x12J\n" +
 	"\x06action\x18\x01 \x01(\x0e2*.coreapi.model.MessageLog.MessageLogActionB\x06\xbaH\x03\xc8\x01\x01R\x06action\x12\x16\n" +
 	"\x06values\x18\x02 \x03(\tR\x06values\x12!\n" +
 	"\ftrigger_type\x18\x03 \x01(\tR\vtriggerType\x12\x1d\n" +
 	"\n" +
-	"trigger_id\x18\x04 \x01(\tR\ttriggerId\"\x92\f\n" +
+	"trigger_id\x18\x04 \x01(\tR\ttriggerId\"\xe3\f\n" +
 	"\x10MessageLogAction\x12\"\n" +
 	"\x1eMESSAGE_LOG_ACTION_UNSPECIFIED\x10\x00\x12\"\n" +
 	"\x1eMESSAGE_LOG_ACTION_CHANGE_NAME\x10\x01\x12#\n" +
@@ -2564,7 +2572,9 @@ const file_coreapi_model_message_proto_rawDesc = "" +
 	"\x1dMESSAGE_LOG_ACTION_START_TASK\x10'\x12\"\n" +
 	"\x1eMESSAGE_LOG_ACTION_APPLY_RULES\x10(\x12)\n" +
 	"%MESSAGE_LOG_ACTION_CANCEL_ALF_BY_USER\x10)\x12$\n" +
-	" MESSAGE_LOG_ACTION_FALLBACK_CALL\x10*\"\xa0\x01\n" +
+	" MESSAGE_LOG_ACTION_FALLBACK_CALL\x10*\x12(\n" +
+	"$MESSAGE_LOG_ACTION_REGISTER_CALLBACK\x10+\x12%\n" +
+	"!MESSAGE_LOG_ACTION_CLOSE_CALLBACK\x10,\"\xa0\x01\n" +
 	"\x0fMessageReaction\x12l\n" +
 	"\n" +
 	"emoji_name\x18\x01 \x01(\tBM\xbaHJ\xba\x01D\n" +
