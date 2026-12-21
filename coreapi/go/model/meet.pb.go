@@ -181,7 +181,12 @@ type CallLog struct {
 	// List of manager IDs who participated in or handled the call.
 	//
 	// +kubebuilder:example=["9187","9189"]
-	ManagerIds    []string `protobuf:"bytes,12,rep,name=manager_ids,json=managerIds,proto3" json:"manager_ids,omitempty"`
+	ManagerIds []string `protobuf:"bytes,12,rep,name=manager_ids,json=managerIds,proto3" json:"manager_ids,omitempty"`
+	// Call ID. Same as the ID of the call message in the user chat.
+	//
+	// +kubebuilder:validation:Required
+	// +kubebuilder:example="6912e53c0b958678c533"
+	Id            string `protobuf:"bytes,13,opt,name=id,proto3" json:"id,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -298,6 +303,13 @@ func (x *CallLog) GetManagerIds() []string {
 		return x.ManagerIds
 	}
 	return nil
+}
+
+func (x *CallLog) GetId() string {
+	if x != nil {
+		return x.Id
+	}
+	return ""
 }
 
 // MeetMessage represents a speech-to-text transcription message within a meet session.
@@ -455,7 +467,7 @@ var File_coreapi_model_meet_proto protoreflect.FileDescriptor
 
 const file_coreapi_model_meet_proto_rawDesc = "" +
 	"\n" +
-	"\x18coreapi/model/meet.proto\x12\rcoreapi.model\x1a\x1bbuf/validate/validate.proto\x1a\x1fcoreapi/model/entity_type.proto\x1a#coreapi/model/message_content.proto\x1a\x1dcoreapi/model/user_chat.proto\x1a\x1fgoogle/protobuf/timestamp.proto\"\xbf\x04\n" +
+	"\x18coreapi/model/meet.proto\x12\rcoreapi.model\x1a\x1bbuf/validate/validate.proto\x1a\x1fcoreapi/model/entity_type.proto\x1a#coreapi/model/message_content.proto\x1a\x1dcoreapi/model/user_chat.proto\x1a\x1fgoogle/protobuf/timestamp.proto\"\xd7\x04\n" +
 	"\aCallLog\x12%\n" +
 	"\n" +
 	"channel_id\x18\x01 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\tchannelId\x12@\n" +
@@ -475,7 +487,8 @@ const file_coreapi_model_meet_proto_rawDesc = "" +
 	"\fuser_chat_id\x18\v \x01(\tR\n" +
 	"userChatId\x12\x1f\n" +
 	"\vmanager_ids\x18\f \x03(\tR\n" +
-	"managerIds\"\xe7\x03\n" +
+	"managerIds\x12\x16\n" +
+	"\x02id\x18\r \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\x02id\"\xe7\x03\n" +
 	"\vMeetMessage\x12\x16\n" +
 	"\x02id\x18\x01 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\x02id\x12%\n" +
 	"\n" +

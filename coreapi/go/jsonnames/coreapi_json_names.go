@@ -87,6 +87,7 @@ var coreAPIFieldNames = map[string]map[string]fieldName{
 		"closed_at":     {jsonName: "closedAt"},
 		"user_chat_id":  {jsonName: "userChatId"},
 		"manager_ids":   {jsonName: "managerIds"},
+		"id":            {jsonName: "id"},
 	},
 	"coreapi.model.Campaign": {
 		"id":                        {jsonName: "id"},

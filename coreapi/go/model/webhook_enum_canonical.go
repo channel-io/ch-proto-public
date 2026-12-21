@@ -5,14 +5,14 @@ package model
 // GetString returns the canonical string for WebhookScope.
 func (x WebhookScope) GetString() string {
 	switch x {
+	case WebhookScope_WEBHOOK_SCOPE_CALL_ENDED:
+		return "callEnded"
 	case WebhookScope_WEBHOOK_SCOPE_LEAD_DELETED:
 		return "leadDeleted"
 	case WebhookScope_WEBHOOK_SCOPE_LEAD_UPSERTED_CONTACT:
 		return "leadUpsertedContact"
 	case WebhookScope_WEBHOOK_SCOPE_LEAD_UPSERTED_SUBSCRIPTION:
 		return "leadUpsertedSubscription"
-	case WebhookScope_WEBHOOK_SCOPE_MEET_ENDED_CALL:
-		return "meetEndedCall"
 	case WebhookScope_WEBHOOK_SCOPE_MEMBER_DELETED:
 		return "memberDeleted"
 	case WebhookScope_WEBHOOK_SCOPE_MEMBER_UPSERTED_CONTACT:
@@ -33,14 +33,14 @@ func (x WebhookScope) GetString() string {
 // WebhookScopeForString returns the WebhookScope enum for the given canonical string.
 func WebhookScopeForString(value string) WebhookScope {
 	switch value {
+	case "callEnded":
+		return WebhookScope_WEBHOOK_SCOPE_CALL_ENDED
 	case "leadDeleted":
 		return WebhookScope_WEBHOOK_SCOPE_LEAD_DELETED
 	case "leadUpsertedContact":
 		return WebhookScope_WEBHOOK_SCOPE_LEAD_UPSERTED_CONTACT
 	case "leadUpsertedSubscription":
 		return WebhookScope_WEBHOOK_SCOPE_LEAD_UPSERTED_SUBSCRIPTION
-	case "meetEndedCall":
-		return WebhookScope_WEBHOOK_SCOPE_MEET_ENDED_CALL
 	case "memberDeleted":
 		return WebhookScope_WEBHOOK_SCOPE_MEMBER_DELETED
 	case "memberUpsertedContact":

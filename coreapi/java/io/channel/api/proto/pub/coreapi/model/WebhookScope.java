@@ -100,9 +100,9 @@ public enum WebhookScope
    * Triggered when a call in a user chat ends, including missed calls.
    * </pre>
    *
-   * <code>WEBHOOK_SCOPE_MEET_ENDED_CALL = 10;</code>
+   * <code>WEBHOOK_SCOPE_CALL_ENDED = 10;</code>
    */
-  WEBHOOK_SCOPE_MEET_ENDED_CALL(10),
+  WEBHOOK_SCOPE_CALL_ENDED(10),
   UNRECOGNIZED(-1),
   ;
 
@@ -200,9 +200,9 @@ public enum WebhookScope
    * Triggered when a call in a user chat ends, including missed calls.
    * </pre>
    *
-   * <code>WEBHOOK_SCOPE_MEET_ENDED_CALL = 10;</code>
+   * <code>WEBHOOK_SCOPE_CALL_ENDED = 10;</code>
    */
-  public static final int WEBHOOK_SCOPE_MEET_ENDED_CALL_VALUE = 10;
+  public static final int WEBHOOK_SCOPE_CALL_ENDED_VALUE = 10;
 
 
   public final int getNumber() {
@@ -239,7 +239,7 @@ public enum WebhookScope
       case 7: return WEBHOOK_SCOPE_MEMBER_UPSERTED_CONTACT;
       case 8: return WEBHOOK_SCOPE_MEMBER_UPSERTED_SUBSCRIPTION;
       case 9: return WEBHOOK_SCOPE_MEMBER_DELETED;
-      case 10: return WEBHOOK_SCOPE_MEET_ENDED_CALL;
+      case 10: return WEBHOOK_SCOPE_CALL_ENDED;
       default: return null;
     }
   }
@@ -301,10 +301,10 @@ public enum WebhookScope
    */
   public static WebhookScope forString(String value) {
   	switch (value) {
+      case "callEnded": return WEBHOOK_SCOPE_CALL_ENDED;
       case "leadDeleted": return WEBHOOK_SCOPE_LEAD_DELETED;
       case "leadUpsertedContact": return WEBHOOK_SCOPE_LEAD_UPSERTED_CONTACT;
       case "leadUpsertedSubscription": return WEBHOOK_SCOPE_LEAD_UPSERTED_SUBSCRIPTION;
-      case "meetEndedCall": return WEBHOOK_SCOPE_MEET_ENDED_CALL;
       case "memberDeleted": return WEBHOOK_SCOPE_MEMBER_DELETED;
       case "memberUpsertedContact": return WEBHOOK_SCOPE_MEMBER_UPSERTED_CONTACT;
       case "memberUpsertedSubscription": return WEBHOOK_SCOPE_MEMBER_UPSERTED_SUBSCRIPTION;
@@ -320,10 +320,10 @@ public enum WebhookScope
    */
   public final String getString() {
   	switch (this) {
+      case WEBHOOK_SCOPE_CALL_ENDED: return "callEnded";
       case WEBHOOK_SCOPE_LEAD_DELETED: return "leadDeleted";
       case WEBHOOK_SCOPE_LEAD_UPSERTED_CONTACT: return "leadUpsertedContact";
       case WEBHOOK_SCOPE_LEAD_UPSERTED_SUBSCRIPTION: return "leadUpsertedSubscription";
-      case WEBHOOK_SCOPE_MEET_ENDED_CALL: return "meetEndedCall";
       case WEBHOOK_SCOPE_MEMBER_DELETED: return "memberDeleted";
       case WEBHOOK_SCOPE_MEMBER_UPSERTED_CONTACT: return "memberUpsertedContact";
       case WEBHOOK_SCOPE_MEMBER_UPSERTED_SUBSCRIPTION: return "memberUpsertedSubscription";

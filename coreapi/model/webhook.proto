@@ -32,7 +32,7 @@ enum WebhookScope {
   // Triggered when a member is deleted.
   WEBHOOK_SCOPE_MEMBER_DELETED = 9;
   // Triggered when a call in a user chat ends, including missed calls.
-  WEBHOOK_SCOPE_MEET_ENDED_CALL = 10;
+  WEBHOOK_SCOPE_CALL_ENDED = 10;
 }
 
 // Webhook represents a channel's webhook endpoint configuration.

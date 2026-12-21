@@ -98,6 +98,12 @@ message CallLog {
   //
   // +kubebuilder:example=["9187","9189"]
   repeated string manager_ids = 12;
+
+  // Call ID. Same as the ID of the call message in the user chat.
+  //
+  // +kubebuilder:validation:Required
+  // +kubebuilder:example="6912e53c0b958678c533"
+  string id = 13 [(buf.validate.field).required = true];
 }
 
 // MeetMessage represents a speech-to-text transcription message within a meet session.

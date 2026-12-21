@@ -50,7 +50,7 @@ public final class Meet extends com.google.protobuf.GeneratedFile {
       "model/entity_type.proto\032#coreapi/model/m" +
       "essage_content.proto\032\035coreapi/model/user" +
       "_chat.proto\032\037google/protobuf/timestamp.p" +
-      "roto\"\277\004\n\007CallLog\022%\n\nchannel_id\030\001 \001(\tB\006\272H" +
+      "roto\"\327\004\n\007CallLog\022%\n\nchannel_id\030\001 \001(\tB\006\272H" +
       "\003\310\001\001R\tchannelId\022@\n\rmissed_reason\030\002 \001(\0162\033" +
       ".coreapi.model.MissedReasonR\014missedReaso" +
       "n\022:\n\tdirection\030\003 \001(\0162\034.coreapi.model.Cal" +
@@ -64,27 +64,27 @@ public final class Meet extends com.google.protobuf.GeneratedFile {
       "mestampR\tengagedAt\0227\n\tclosed_at\030\n \001(\0132\032." +
       "google.protobuf.TimestampR\010closedAt\022 \n\014u" +
       "ser_chat_id\030\013 \001(\tR\nuserChatId\022\037\n\013manager" +
-      "_ids\030\014 \003(\tR\nmanagerIds\"\347\003\n\013MeetMessage\022\026" +
-      "\n\002id\030\001 \001(\tB\006\272H\003\310\001\001R\002id\022%\n\nchannel_id\030\002 \001" +
-      "(\tB\006\272H\003\310\001\001R\tchannelId\022<\n\tchat_type\030\003 \001(\016" +
-      "2\027.coreapi.model.ChatTypeB\006\272H\003\310\001\001R\010chatT" +
-      "ype\022\037\n\007chat_id\030\004 \001(\tB\006\272H\003\310\001\001R\006chatId\022B\n\013" +
-      "person_type\030\005 \001(\0162\031.coreapi.model.Person" +
-      "TypeB\006\272H\003\310\001\001R\npersonType\022#\n\tperson_id\030\006 " +
-      "\001(\tB\006\272H\003\310\001\001R\010personId\022,\n\006blocks\030\007 \003(\0132\024." +
-      "coreapi.model.BlockR\006blocks\022\035\n\nplain_tex" +
-      "t\030\010 \001(\tR\tplainText\022A\n\ncreated_at\030\t \001(\0132\032" +
-      ".google.protobuf.TimestampB\006\272H\003\310\001\001R\tcrea" +
-      "tedAt\022A\n\nupdated_at\030\n \001(\0132\032.google.proto" +
-      "buf.TimestampB\006\272H\003\310\001\001R\tupdatedAt*h\n\rCall" +
-      "Direction\022\036\n\032CALL_DIRECTION_UNSPECIFIED\020" +
-      "\000\022\032\n\026CALL_DIRECTION_INBOUND\020\001\022\033\n\027CALL_DI" +
-      "RECTION_OUTBOUND\020\002*W\n\tCallState\022\032\n\026CALL_" +
-      "STATE_UNSPECIFIED\020\000\022\026\n\022CALL_STATE_WAITIN" +
-      "G\020\001\022\026\n\022CALL_STATE_ENGAGED\020\002Bb\n&io.channe" +
-      "l.api.proto.pub.coreapi.modelP\001Z6github." +
-      "com/channel-io/ch-proto-public/coreapi/g" +
-      "o/modelb\006proto3"
+      "_ids\030\014 \003(\tR\nmanagerIds\022\026\n\002id\030\r \001(\tB\006\272H\003\310" +
+      "\001\001R\002id\"\347\003\n\013MeetMessage\022\026\n\002id\030\001 \001(\tB\006\272H\003\310" +
+      "\001\001R\002id\022%\n\nchannel_id\030\002 \001(\tB\006\272H\003\310\001\001R\tchan" +
+      "nelId\022<\n\tchat_type\030\003 \001(\0162\027.coreapi.model" +
+      ".ChatTypeB\006\272H\003\310\001\001R\010chatType\022\037\n\007chat_id\030\004" +
+      " \001(\tB\006\272H\003\310\001\001R\006chatId\022B\n\013person_type\030\005 \001(" +
+      "\0162\031.coreapi.model.PersonTypeB\006\272H\003\310\001\001R\npe" +
+      "rsonType\022#\n\tperson_id\030\006 \001(\tB\006\272H\003\310\001\001R\010per" +
+      "sonId\022,\n\006blocks\030\007 \003(\0132\024.coreapi.model.Bl" +
+      "ockR\006blocks\022\035\n\nplain_text\030\010 \001(\tR\tplainTe" +
+      "xt\022A\n\ncreated_at\030\t \001(\0132\032.google.protobuf" +
+      ".TimestampB\006\272H\003\310\001\001R\tcreatedAt\022A\n\nupdated" +
+      "_at\030\n \001(\0132\032.google.protobuf.TimestampB\006\272" +
+      "H\003\310\001\001R\tupdatedAt*h\n\rCallDirection\022\036\n\032CAL" +
+      "L_DIRECTION_UNSPECIFIED\020\000\022\032\n\026CALL_DIRECT" +
+      "ION_INBOUND\020\001\022\033\n\027CALL_DIRECTION_OUTBOUND" +
+      "\020\002*W\n\tCallState\022\032\n\026CALL_STATE_UNSPECIFIE" +
+      "D\020\000\022\026\n\022CALL_STATE_WAITING\020\001\022\026\n\022CALL_STAT" +
+      "E_ENGAGED\020\002Bb\n&io.channel.api.proto.pub." +
+      "coreapi.modelP\001Z6github.com/channel-io/c" +
+      "h-proto-public/coreapi/go/modelb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -100,7 +100,7 @@ public final class Meet extends com.google.protobuf.GeneratedFile {
     internal_static_coreapi_model_CallLog_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_coreapi_model_CallLog_descriptor,
-        new java.lang.String[] { "ChannelId", "MissedReason", "Direction", "State", "From", "To", "CreatedAt", "UpdatedAt", "EngagedAt", "ClosedAt", "UserChatId", "ManagerIds", });
+        new java.lang.String[] { "ChannelId", "MissedReason", "Direction", "State", "From", "To", "CreatedAt", "UpdatedAt", "EngagedAt", "ClosedAt", "UserChatId", "ManagerIds", "Id", });
     internal_static_coreapi_model_MeetMessage_descriptor =
       getDescriptor().getMessageType(1);
     internal_static_coreapi_model_MeetMessage_fieldAccessorTable = new
