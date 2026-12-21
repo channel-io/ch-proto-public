@@ -166,12 +166,12 @@ public final class MessageOuterClass extends com.google.protobuf.GeneratedFile {
       "count\030\004 \001(\005B\006\272H\003\310\001\001R\nreplyCount\0224\n\tchat_" +
       "type\030\005 \001(\0162\027.coreapi.model.ChatTypeR\010cha" +
       "tType\022\027\n\007chat_id\030\006 \001(\tR\006chatId\022&\n\017root_m" +
-      "essage_id\030\007 \001(\tR\rrootMessageId\"\307\r\n\nMessa" +
+      "essage_id\030\007 \001(\tR\rrootMessageId\"\230\016\n\nMessa" +
       "geLog\022J\n\006action\030\001 \001(\0162*.coreapi.model.Me" +
       "ssageLog.MessageLogActionB\006\272H\003\310\001\001R\006actio" +
       "n\022\026\n\006values\030\002 \003(\tR\006values\022!\n\014trigger_typ" +
       "e\030\003 \001(\tR\013triggerType\022\035\n\ntrigger_id\030\004 \001(\t" +
-      "R\ttriggerId\"\222\014\n\020MessageLogAction\022\"\n\036MESS" +
+      "R\ttriggerId\"\343\014\n\020MessageLogAction\022\"\n\036MESS" +
       "AGE_LOG_ACTION_UNSPECIFIED\020\000\022\"\n\036MESSAGE_" +
       "LOG_ACTION_CHANGE_NAME\020\001\022#\n\037MESSAGE_LOG_" +
       "ACTION_CHANGE_SCOPE\020\002\022\034\n\030MESSAGE_LOG_ACT" +
@@ -210,100 +210,102 @@ public final class MessageOuterClass extends com.google.protobuf.GeneratedFile {
       "TART_TASK\020\'\022\"\n\036MESSAGE_LOG_ACTION_APPLY_" +
       "RULES\020(\022)\n%MESSAGE_LOG_ACTION_CANCEL_ALF" +
       "_BY_USER\020)\022$\n MESSAGE_LOG_ACTION_FALLBAC" +
-      "K_CALL\020*\"\240\001\n\017MessageReaction\022l\n\nemoji_na" +
-      "me\030\001 \001(\tBM\272HJ\272\001D\n\rstring.minLen\022\"value m" +
-      "ust be at least 1 character\032\017size(this) " +
-      ">= 1\310\001\001R\temojiName\022\037\n\013person_keys\030\002 \003(\tR" +
-      "\npersonKeys\"\242\010\n\013MessageMeet\022\016\n\002id\030\001 \001(\tR" +
-      "\002id\0224\n\tchat_type\030\002 \001(\0162\027.coreapi.model.C" +
-      "hatTypeR\010chatType\022\035\n\nchannel_id\030\003 \001(\tR\tc" +
-      "hannelId\022:\n\005state\030\004 \001(\0162$.coreapi.model." +
-      "MessageMeet.MeetStateR\005state\0227\n\004mode\030\005 \001" +
-      "(\0162#.coreapi.model.MessageMeet.MeetModeR" +
-      "\004mode\022\'\n\017amassed_persons\030\006 \003(\tR\016amassedP" +
-      "ersons\022B\n\017room_started_at\030\007 \001(\0132\032.google" +
-      ".protobuf.TimestampR\rroomStartedAt\022+\n\004ca" +
-      "ll\030\010 \001(\0132\027.google.protobuf.StructR\004call\022" +
-      "-\n\005front\030\t \001(\0132\027.google.protobuf.StructR" +
-      "\005front\0225\n\trecording\030\n \001(\0132\027.google.proto" +
-      "buf.StructR\trecording\022\030\n\007country\030\013 \001(\tR\007" +
-      "country\022>\n\rmeet_ended_at\030\014 \001(\0132\032.google." +
-      "protobuf.TimestampR\013meetEndedAt\022\037\n\013manag" +
-      "er_ids\030\r \003(\tR\nmanagerIds\022@\n\tmeet_type\030\016 " +
-      "\001(\0162#.coreapi.model.MessageMeet.MeetType" +
-      "R\010meetType\022\027\n\007bot_ids\030\017 \003(\tR\006botIds\"\255\001\n\t" +
-      "MeetState\022\032\n\026MEET_STATE_UNSPECIFIED\020\000\022\023\n" +
-      "\017MEET_STATE_LIVE\020\001\022\024\n\020MEET_STATE_ENDED\020\002" +
-      "\022\033\n\027MEET_STATE_TRANSCRIBING\020\003\022\032\n\026MEET_ST" +
-      "ATE_TRANSCRIBED\020\004\022 \n\034MEET_STATE_TRANSCRI" +
-      "BE_FAILED\020\005\"O\n\010MeetMode\022\031\n\025MEET_MODE_UNS" +
-      "PECIFIED\020\000\022\023\n\017MEET_MODE_AUDIO\020\001\022\023\n\017MEET_" +
-      "MODE_VIDEO\020\002\"b\n\010MeetType\022\031\n\025MEET_TYPE_UN" +
-      "SPECIFIED\020\000\022\023\n\017MEET_TYPE_FRONT\020\001\022\022\n\016MEET" +
-      "_TYPE_CALL\020\002\022\022\n\016MEET_TYPE_TEAM\020\003\"\306\001\n\nMes" +
-      "sageAlf\022\037\n\013handling_id\030\001 \001(\tR\nhandlingId" +
-      "\022$\n\016alf_session_id\030\002 \001(\tR\014alfSessionId\0227" +
-      "\n\nreferences\030\003 \003(\0132\027.google.protobuf.Str" +
-      "uctR\nreferences\0228\n\024mention_alf_answered\030" +
-      "\004 \001(\010B\006\272H\003\310\001\001R\022mentionAlfAnswered\"O\n\022Mes" +
-      "sageAlfProgress\022\035\n\nplain_text\030\001 \001(\tR\tpla" +
-      "inText\022\032\n\004type\030\002 \001(\tB\006\272H\003\310\001\001R\004type\"\374\004\n\014M" +
-      "essageEmail\022\016\n\002id\030\001 \001(\tR\002id\022H\n\tdirection" +
-      "\030\002 \001(\0162*.coreapi.model.MessageEmail.Emai" +
-      "lDirectionR\tdirection\022+\n\004from\030\003 \001(\0132\027.go" +
-      "ogle.protobuf.StructR\004from\022\'\n\002to\030\004 \003(\0132\027" +
-      ".google.protobuf.StructR\002to\022\'\n\002cc\030\005 \003(\0132" +
-      "\027.google.protobuf.StructR\002cc\022)\n\003bcc\030\006 \003(" +
-      "\0132\027.google.protobuf.StructR\003bcc\0222\n\010reply" +
-      "_to\030\007 \001(\0132\027.google.protobuf.StructR\007repl" +
-      "yTo\022\030\n\007subject\030\010 \001(\tR\007subject\022\037\n\013has_his" +
-      "tory\030\t \001(\010R\nhasHistory\022-\n\023reply_to_messa" +
-      "ge_id\030\n \001(\tR\020replyToMessageId\022!\n\014receive" +
-      "d_for\030\013 \001(\tR\013receivedFor\0229\n\ncreated_at\030\014" +
-      " \001(\0132\032.google.protobuf.TimestampR\tcreate" +
-      "dAt\"l\n\016EmailDirection\022\037\n\033EMAIL_DIRECTION" +
-      "_UNSPECIFIED\020\000\022\033\n\027EMAIL_DIRECTION_INBOUN" +
-      "D\020\001\022\034\n\030EMAIL_DIRECTION_OUTBOUND\020\002\"f\n\nMes" +
-      "sageIvr\0229\n\naudio_file\030\001 \001(\0132\032.coreapi.mo" +
-      "del.MessageFileR\taudioFile\022\035\n\ndial_input" +
-      "\030\002 \001(\tR\tdialInput\"\201\003\n\020MessageMarketing\022\022" +
-      "\n\004type\030\001 \001(\tR\004type\022\016\n\002id\030\002 \001(\tR\002id\022 \n\013ad" +
-      "vertising\030\003 \001(\010R\013advertising\022-\n\023send_to_" +
-      "offline_xms\030\004 \001(\010R\020sendToOfflineXms\0221\n\025s" +
-      "end_to_offline_email\030\005 \001(\010R\022sendToOfflin" +
-      "eEmail\022Q\n\rexposure_type\030\006 \001(\0162,.coreapi." +
-      "model.MessageMarketing.ExposureTypeR\014exp" +
-      "osureType\022$\n\016image_link_url\030\007 \001(\tR\014image" +
-      "LinkUrl\"L\n\014ExposureType\022\035\n\031EXPOSURE_TYPE" +
-      "_UNSPECIFIED\020\000\022\035\n\031EXPOSURE_TYPE_FULL_SCR" +
-      "EEN\020\001\"\344\001\n\017MessageWorkflow\022\016\n\002id\030\001 \001(\tR\002i" +
-      "d\022\037\n\013revision_id\030\002 \001(\tR\nrevisionId\022\035\n\nse" +
-      "ction_id\030\003 \001(\tR\tsectionId\022!\n\014action_inde" +
-      "x\030\004 \001(\005R\013actionIndex\022(\n\020submit_button_id" +
-      "\030\005 \001(\tR\016submitButtonId\0224\n\022button_bot_mes" +
-      "sage\030\006 \001(\010B\006\272H\003\310\001\001R\020buttonBotMessage\"\334\001\n" +
-      "\024MessageCustomPayload\022+\n\004data\030\001 \001(\0132\027.go" +
-      "ogle.protobuf.StructR\004data\022W\n\014param_mapp" +
-      "er\030\002 \003(\01324.coreapi.model.MessageCustomPa" +
-      "yload.ParamMapperEntryR\013paramMapper\032>\n\020P" +
-      "aramMapperEntry\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005val" +
-      "ue\030\002 \001(\tR\005value:\0028\001*\225\001\n\014MessageState\022\035\n\031" +
-      "MESSAGE_STATE_UNSPECIFIED\020\000\022\031\n\025MESSAGE_S" +
-      "TATE_SENDING\020\001\022\026\n\022MESSAGE_STATE_SENT\020\002\022\030" +
-      "\n\024MESSAGE_STATE_FAILED\020\003\022\031\n\025MESSAGE_STAT" +
-      "E_REMOVED\020\004*\217\001\n\017MediumSyncState\022!\n\035MEDIU" +
-      "M_SYNC_STATE_UNSPECIFIED\020\000\022\035\n\031MEDIUM_SYN" +
-      "C_STATE_SYNCING\020\001\022\034\n\030MEDIUM_SYNC_STATE_S" +
-      "YNCED\020\002\022\034\n\030MEDIUM_SYNC_STATE_FAILED\020\003*n\n" +
-      "\nAlertLevel\022\033\n\027ALERT_LEVEL_UNSPECIFIED\020\000" +
-      "\022\025\n\021ALERT_LEVEL_ALERT\020\001\022\026\n\022ALERT_LEVEL_U" +
-      "NREAD\020\002\022\024\n\020ALERT_LEVEL_NONE\020\003*w\n\013Writing" +
-      "Type\022\034\n\030WRITING_TYPE_UNSPECIFIED\020\000\022\031\n\025WR" +
-      "ITING_TYPE_STANDARD\020\001\022\027\n\023WRITING_TYPE_CU" +
-      "STOM\020\002\022\026\n\022WRITING_TYPE_EMAIL\020\003Bb\n&io.cha" +
-      "nnel.api.proto.pub.coreapi.modelP\001Z6gith" +
-      "ub.com/channel-io/ch-proto-public/coreap" +
-      "i/go/modelb\006proto3"
+      "K_CALL\020*\022(\n$MESSAGE_LOG_ACTION_REGISTER_" +
+      "CALLBACK\020+\022%\n!MESSAGE_LOG_ACTION_CLOSE_C" +
+      "ALLBACK\020,\"\240\001\n\017MessageReaction\022l\n\nemoji_n" +
+      "ame\030\001 \001(\tBM\272HJ\272\001D\n\rstring.minLen\022\"value " +
+      "must be at least 1 character\032\017size(this)" +
+      " >= 1\310\001\001R\temojiName\022\037\n\013person_keys\030\002 \003(\t" +
+      "R\npersonKeys\"\242\010\n\013MessageMeet\022\016\n\002id\030\001 \001(\t" +
+      "R\002id\0224\n\tchat_type\030\002 \001(\0162\027.coreapi.model." +
+      "ChatTypeR\010chatType\022\035\n\nchannel_id\030\003 \001(\tR\t" +
+      "channelId\022:\n\005state\030\004 \001(\0162$.coreapi.model" +
+      ".MessageMeet.MeetStateR\005state\0227\n\004mode\030\005 " +
+      "\001(\0162#.coreapi.model.MessageMeet.MeetMode" +
+      "R\004mode\022\'\n\017amassed_persons\030\006 \003(\tR\016amassed" +
+      "Persons\022B\n\017room_started_at\030\007 \001(\0132\032.googl" +
+      "e.protobuf.TimestampR\rroomStartedAt\022+\n\004c" +
+      "all\030\010 \001(\0132\027.google.protobuf.StructR\004call" +
+      "\022-\n\005front\030\t \001(\0132\027.google.protobuf.Struct" +
+      "R\005front\0225\n\trecording\030\n \001(\0132\027.google.prot" +
+      "obuf.StructR\trecording\022\030\n\007country\030\013 \001(\tR" +
+      "\007country\022>\n\rmeet_ended_at\030\014 \001(\0132\032.google" +
+      ".protobuf.TimestampR\013meetEndedAt\022\037\n\013mana" +
+      "ger_ids\030\r \003(\tR\nmanagerIds\022@\n\tmeet_type\030\016" +
+      " \001(\0162#.coreapi.model.MessageMeet.MeetTyp" +
+      "eR\010meetType\022\027\n\007bot_ids\030\017 \003(\tR\006botIds\"\255\001\n" +
+      "\tMeetState\022\032\n\026MEET_STATE_UNSPECIFIED\020\000\022\023" +
+      "\n\017MEET_STATE_LIVE\020\001\022\024\n\020MEET_STATE_ENDED\020" +
+      "\002\022\033\n\027MEET_STATE_TRANSCRIBING\020\003\022\032\n\026MEET_S" +
+      "TATE_TRANSCRIBED\020\004\022 \n\034MEET_STATE_TRANSCR" +
+      "IBE_FAILED\020\005\"O\n\010MeetMode\022\031\n\025MEET_MODE_UN" +
+      "SPECIFIED\020\000\022\023\n\017MEET_MODE_AUDIO\020\001\022\023\n\017MEET" +
+      "_MODE_VIDEO\020\002\"b\n\010MeetType\022\031\n\025MEET_TYPE_U" +
+      "NSPECIFIED\020\000\022\023\n\017MEET_TYPE_FRONT\020\001\022\022\n\016MEE" +
+      "T_TYPE_CALL\020\002\022\022\n\016MEET_TYPE_TEAM\020\003\"\306\001\n\nMe" +
+      "ssageAlf\022\037\n\013handling_id\030\001 \001(\tR\nhandlingI" +
+      "d\022$\n\016alf_session_id\030\002 \001(\tR\014alfSessionId\022" +
+      "7\n\nreferences\030\003 \003(\0132\027.google.protobuf.St" +
+      "ructR\nreferences\0228\n\024mention_alf_answered" +
+      "\030\004 \001(\010B\006\272H\003\310\001\001R\022mentionAlfAnswered\"O\n\022Me" +
+      "ssageAlfProgress\022\035\n\nplain_text\030\001 \001(\tR\tpl" +
+      "ainText\022\032\n\004type\030\002 \001(\tB\006\272H\003\310\001\001R\004type\"\374\004\n\014" +
+      "MessageEmail\022\016\n\002id\030\001 \001(\tR\002id\022H\n\tdirectio" +
+      "n\030\002 \001(\0162*.coreapi.model.MessageEmail.Ema" +
+      "ilDirectionR\tdirection\022+\n\004from\030\003 \001(\0132\027.g" +
+      "oogle.protobuf.StructR\004from\022\'\n\002to\030\004 \003(\0132" +
+      "\027.google.protobuf.StructR\002to\022\'\n\002cc\030\005 \003(\013" +
+      "2\027.google.protobuf.StructR\002cc\022)\n\003bcc\030\006 \003" +
+      "(\0132\027.google.protobuf.StructR\003bcc\0222\n\010repl" +
+      "y_to\030\007 \001(\0132\027.google.protobuf.StructR\007rep" +
+      "lyTo\022\030\n\007subject\030\010 \001(\tR\007subject\022\037\n\013has_hi" +
+      "story\030\t \001(\010R\nhasHistory\022-\n\023reply_to_mess" +
+      "age_id\030\n \001(\tR\020replyToMessageId\022!\n\014receiv" +
+      "ed_for\030\013 \001(\tR\013receivedFor\0229\n\ncreated_at\030" +
+      "\014 \001(\0132\032.google.protobuf.TimestampR\tcreat" +
+      "edAt\"l\n\016EmailDirection\022\037\n\033EMAIL_DIRECTIO" +
+      "N_UNSPECIFIED\020\000\022\033\n\027EMAIL_DIRECTION_INBOU" +
+      "ND\020\001\022\034\n\030EMAIL_DIRECTION_OUTBOUND\020\002\"f\n\nMe" +
+      "ssageIvr\0229\n\naudio_file\030\001 \001(\0132\032.coreapi.m" +
+      "odel.MessageFileR\taudioFile\022\035\n\ndial_inpu" +
+      "t\030\002 \001(\tR\tdialInput\"\201\003\n\020MessageMarketing\022" +
+      "\022\n\004type\030\001 \001(\tR\004type\022\016\n\002id\030\002 \001(\tR\002id\022 \n\013a" +
+      "dvertising\030\003 \001(\010R\013advertising\022-\n\023send_to" +
+      "_offline_xms\030\004 \001(\010R\020sendToOfflineXms\0221\n\025" +
+      "send_to_offline_email\030\005 \001(\010R\022sendToOffli" +
+      "neEmail\022Q\n\rexposure_type\030\006 \001(\0162,.coreapi" +
+      ".model.MessageMarketing.ExposureTypeR\014ex" +
+      "posureType\022$\n\016image_link_url\030\007 \001(\tR\014imag" +
+      "eLinkUrl\"L\n\014ExposureType\022\035\n\031EXPOSURE_TYP" +
+      "E_UNSPECIFIED\020\000\022\035\n\031EXPOSURE_TYPE_FULL_SC" +
+      "REEN\020\001\"\344\001\n\017MessageWorkflow\022\016\n\002id\030\001 \001(\tR\002" +
+      "id\022\037\n\013revision_id\030\002 \001(\tR\nrevisionId\022\035\n\ns" +
+      "ection_id\030\003 \001(\tR\tsectionId\022!\n\014action_ind" +
+      "ex\030\004 \001(\005R\013actionIndex\022(\n\020submit_button_i" +
+      "d\030\005 \001(\tR\016submitButtonId\0224\n\022button_bot_me" +
+      "ssage\030\006 \001(\010B\006\272H\003\310\001\001R\020buttonBotMessage\"\334\001" +
+      "\n\024MessageCustomPayload\022+\n\004data\030\001 \001(\0132\027.g" +
+      "oogle.protobuf.StructR\004data\022W\n\014param_map" +
+      "per\030\002 \003(\01324.coreapi.model.MessageCustomP" +
+      "ayload.ParamMapperEntryR\013paramMapper\032>\n\020" +
+      "ParamMapperEntry\022\020\n\003key\030\001 \001(\tR\003key\022\024\n\005va" +
+      "lue\030\002 \001(\tR\005value:\0028\001*\225\001\n\014MessageState\022\035\n" +
+      "\031MESSAGE_STATE_UNSPECIFIED\020\000\022\031\n\025MESSAGE_" +
+      "STATE_SENDING\020\001\022\026\n\022MESSAGE_STATE_SENT\020\002\022" +
+      "\030\n\024MESSAGE_STATE_FAILED\020\003\022\031\n\025MESSAGE_STA" +
+      "TE_REMOVED\020\004*\217\001\n\017MediumSyncState\022!\n\035MEDI" +
+      "UM_SYNC_STATE_UNSPECIFIED\020\000\022\035\n\031MEDIUM_SY" +
+      "NC_STATE_SYNCING\020\001\022\034\n\030MEDIUM_SYNC_STATE_" +
+      "SYNCED\020\002\022\034\n\030MEDIUM_SYNC_STATE_FAILED\020\003*n" +
+      "\n\nAlertLevel\022\033\n\027ALERT_LEVEL_UNSPECIFIED\020" +
+      "\000\022\025\n\021ALERT_LEVEL_ALERT\020\001\022\026\n\022ALERT_LEVEL_" +
+      "UNREAD\020\002\022\024\n\020ALERT_LEVEL_NONE\020\003*w\n\013Writin" +
+      "gType\022\034\n\030WRITING_TYPE_UNSPECIFIED\020\000\022\031\n\025W" +
+      "RITING_TYPE_STANDARD\020\001\022\027\n\023WRITING_TYPE_C" +
+      "USTOM\020\002\022\026\n\022WRITING_TYPE_EMAIL\020\003Bb\n&io.ch" +
+      "annel.api.proto.pub.coreapi.modelP\001Z6git" +
+      "hub.com/channel-io/ch-proto-public/corea" +
+      "pi/go/modelb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

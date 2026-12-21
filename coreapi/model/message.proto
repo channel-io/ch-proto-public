@@ -502,6 +502,10 @@ message MessageLog {
     MESSAGE_LOG_ACTION_CANCEL_ALF_BY_USER = 41;
     // The call fell back to an alternative handler.
     MESSAGE_LOG_ACTION_FALLBACK_CALL = 42;
+    // A callback was registered for the user.
+    MESSAGE_LOG_ACTION_REGISTER_CALLBACK = 43;
+    // The user's callback was closed.
+    MESSAGE_LOG_ACTION_CLOSE_CALLBACK = 44;
   }
 }
 
