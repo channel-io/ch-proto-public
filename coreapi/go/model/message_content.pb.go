@@ -53,6 +53,8 @@ const (
 	MessageOption_MESSAGE_OPTION_SILENT_TO_USER MessageOption = 11
 	// Send an alert notification to the message writer.
 	MessageOption_MESSAGE_OPTION_ALERT_TO_WRITER MessageOption = 12
+	// Do not trigger ALF for this message.
+	MessageOption_MESSAGE_OPTION_DO_NOT_TRIGGER_ALF MessageOption = 13
 )
 
 // Enum value maps for MessageOption.
@@ -71,6 +73,7 @@ var (
 		10: "MESSAGE_OPTION_SILENT_TO_MANAGER",
 		11: "MESSAGE_OPTION_SILENT_TO_USER",
 		12: "MESSAGE_OPTION_ALERT_TO_WRITER",
+		13: "MESSAGE_OPTION_DO_NOT_TRIGGER_ALF",
 	}
 	MessageOption_value = map[string]int32{
 		"MESSAGE_OPTION_UNSPECIFIED":        0,
@@ -86,6 +89,7 @@ var (
 		"MESSAGE_OPTION_SILENT_TO_MANAGER":  10,
 		"MESSAGE_OPTION_SILENT_TO_USER":     11,
 		"MESSAGE_OPTION_ALERT_TO_WRITER":    12,
+		"MESSAGE_OPTION_DO_NOT_TRIGGER_ALF": 13,
 	}
 )
 
@@ -1133,7 +1137,7 @@ const file_coreapi_model_message_content_proto_rawDesc = "" +
 	"\x04form\x18\x06 \x01(\v2\x17.google.protobuf.StructR\x04form\x126\n" +
 	"\aoptions\x18\a \x03(\x0e2\x1c.coreapi.model.MessageOptionR\aoptions\x12\x1d\n" +
 	"\n" +
-	"request_id\x18\b \x01(\tR\trequestId*\xc8\x03\n" +
+	"request_id\x18\b \x01(\tR\trequestId*\xef\x03\n" +
 	"\rMessageOption\x12\x1e\n" +
 	"\x1aMESSAGE_OPTION_UNSPECIFIED\x10\x00\x12!\n" +
 	"\x1dMESSAGE_OPTION_ACT_AS_MANAGER\x10\x01\x12%\n" +
@@ -1148,7 +1152,8 @@ const file_coreapi_model_message_content_proto_rawDesc = "" +
 	" MESSAGE_OPTION_SILENT_TO_MANAGER\x10\n" +
 	"\x12!\n" +
 	"\x1dMESSAGE_OPTION_SILENT_TO_USER\x10\v\x12\"\n" +
-	"\x1eMESSAGE_OPTION_ALERT_TO_WRITER\x10\fBb\n" +
+	"\x1eMESSAGE_OPTION_ALERT_TO_WRITER\x10\f\x12%\n" +
+	"!MESSAGE_OPTION_DO_NOT_TRIGGER_ALF\x10\rBb\n" +
 	"&io.channel.api.proto.pub.coreapi.modelP\x01Z6github.com/channel-io/ch-proto-public/coreapi/go/modelb\x06proto3"
 
 var (

@@ -17,6 +17,8 @@ func (x MessageOption) GetString() string {
 		return "doNotSearch"
 	case MessageOption_MESSAGE_OPTION_DO_NOT_SEND_APP:
 		return "doNotSendApp"
+	case MessageOption_MESSAGE_OPTION_DO_NOT_TRIGGER_ALF:
+		return "doNotTriggerAlf"
 	case MessageOption_MESSAGE_OPTION_DO_NOT_UPDATE_DESK:
 		return "doNotUpdateDesk"
 	case MessageOption_MESSAGE_OPTION_IMMUTABLE:
@@ -49,6 +51,8 @@ func MessageOptionForString(value string) MessageOption {
 		return MessageOption_MESSAGE_OPTION_DO_NOT_SEARCH
 	case "doNotSendApp":
 		return MessageOption_MESSAGE_OPTION_DO_NOT_SEND_APP
+	case "doNotTriggerAlf":
+		return MessageOption_MESSAGE_OPTION_DO_NOT_TRIGGER_ALF
 	case "doNotUpdateDesk":
 		return MessageOption_MESSAGE_OPTION_DO_NOT_UPDATE_DESK
 	case "immutable":

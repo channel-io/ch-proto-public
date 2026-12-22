@@ -387,6 +387,8 @@ enum MessageOption {
   MESSAGE_OPTION_SILENT_TO_USER = 11;
   // Send an alert notification to the message writer.
   MESSAGE_OPTION_ALERT_TO_WRITER = 12;
+  // Do not trigger ALF for this message.
+  MESSAGE_OPTION_DO_NOT_TRIGGER_ALF = 13;
 }
 
 // MessageContent represents the content payload for sending a message via the API.
