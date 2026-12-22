@@ -78,7 +78,7 @@ public interface CallLogOrBuilder extends
 
   /**
    * <pre>
-   * Current lifecycle state indicating whether the call is waiting or connected.
+   * Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
    * </pre>
    *
    * <code>.coreapi.model.CallState state = 4 [json_name = "state"];</code>
@@ -87,7 +87,7 @@ public interface CallLogOrBuilder extends
   int getStateValue();
   /**
    * <pre>
-   * Current lifecycle state indicating whether the call is waiting or connected.
+   * Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
    * </pre>
    *
    * <code>.coreapi.model.CallState state = 4 [json_name = "state"];</code>
@@ -361,4 +361,30 @@ public interface CallLogOrBuilder extends
    */
   com.google.protobuf.ByteString
       getManagerIdsBytes(int index);
+
+  /**
+   * <pre>
+   * Call ID. Same as the ID of the call message in the user chat.
+   *
+   * +kubebuilder:validation:Required
+   * +kubebuilder:example="6912e53c0b958678c533"
+   * </pre>
+   *
+   * <code>string id = 13 [json_name = "id", (.buf.validate.field) = { ... }</code>
+   * @return The id.
+   */
+  java.lang.String getId();
+  /**
+   * <pre>
+   * Call ID. Same as the ID of the call message in the user chat.
+   *
+   * +kubebuilder:validation:Required
+   * +kubebuilder:example="6912e53c0b958678c533"
+   * </pre>
+   *
+   * <code>string id = 13 [json_name = "id", (.buf.validate.field) = { ... }</code>
+   * @return The bytes for id.
+   */
+  com.google.protobuf.ByteString
+      getIdBytes();
 }

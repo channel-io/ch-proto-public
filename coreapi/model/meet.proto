@@ -23,7 +23,8 @@ enum CallDirection {
 }
 
 // Current state of a phone call in its lifecycle. WAITING means the call is ringing
-// or queued and not yet answered; ENGAGED means it is actively connected between participants.
+// or queued and not yet answered; ENGAGED means it is actively connected between participants;
+// ENDED means it finished after being answered; MISSED means it finished without being answered.
 enum CallState {
   // Unspecified or not set.
   CALL_STATE_UNSPECIFIED = 0;
@@ -31,6 +32,10 @@ enum CallState {
   CALL_STATE_WAITING = 1;
   // Actively connected between participants.
   CALL_STATE_ENGAGED = 2;
+  // Finished after being answered.
+  CALL_STATE_ENDED = 3;
+  // Finished without being answered.
+  CALL_STATE_MISSED = 4;
 }
 
 // CallLog represents a record of a phone call associated with a channel.
@@ -50,7 +55,7 @@ message CallLog {
   //
   CallDirection direction = 3;
 
-  // Current lifecycle state indicating whether the call is waiting or connected.
+  // Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
   //
   CallState state = 4;
 
@@ -98,6 +103,12 @@ message CallLog {
   //
   // +kubebuilder:example=["9187","9189"]
   repeated string manager_ids = 12;
+
+  // Call ID. Same as the ID of the call message in the user chat.
+  //
+  // +kubebuilder:validation:Required
+  // +kubebuilder:example="6912e53c0b958678c533"
+  string id = 13 [(buf.validate.field).required = true];
 }
 
 // MeetMessage represents a speech-to-text transcription message within a meet session.

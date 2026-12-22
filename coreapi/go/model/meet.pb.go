@@ -77,7 +77,8 @@ func (CallDirection) EnumDescriptor() ([]byte, []int) {
 }
 
 // Current state of a phone call in its lifecycle. WAITING means the call is ringing
-// or queued and not yet answered; ENGAGED means it is actively connected between participants.
+// or queued and not yet answered; ENGAGED means it is actively connected between participants;
+// ENDED means it finished after being answered; MISSED means it finished without being answered.
 type CallState int32
 
 const (
@@ -87,6 +88,10 @@ const (
 	CallState_CALL_STATE_WAITING CallState = 1
 	// Actively connected between participants.
 	CallState_CALL_STATE_ENGAGED CallState = 2
+	// Finished after being answered.
+	CallState_CALL_STATE_ENDED CallState = 3
+	// Finished without being answered.
+	CallState_CALL_STATE_MISSED CallState = 4
 )
 
 // Enum value maps for CallState.
@@ -95,11 +100,15 @@ var (
 		0: "CALL_STATE_UNSPECIFIED",
 		1: "CALL_STATE_WAITING",
 		2: "CALL_STATE_ENGAGED",
+		3: "CALL_STATE_ENDED",
+		4: "CALL_STATE_MISSED",
 	}
 	CallState_value = map[string]int32{
 		"CALL_STATE_UNSPECIFIED": 0,
 		"CALL_STATE_WAITING":     1,
 		"CALL_STATE_ENGAGED":     2,
+		"CALL_STATE_ENDED":       3,
+		"CALL_STATE_MISSED":      4,
 	}
 )
 
@@ -143,7 +152,7 @@ type CallLog struct {
 	MissedReason MissedReason `protobuf:"varint,2,opt,name=missed_reason,json=missedReason,proto3,enum=coreapi.model.MissedReason" json:"missed_reason,omitempty"`
 	// Whether the call was inbound (received) or outbound (initiated).
 	Direction CallDirection `protobuf:"varint,3,opt,name=direction,proto3,enum=coreapi.model.CallDirection" json:"direction,omitempty"`
-	// Current lifecycle state indicating whether the call is waiting or connected.
+	// Current lifecycle state indicating whether the call is waiting, connected, ended, or missed.
 	State CallState `protobuf:"varint,4,opt,name=state,proto3,enum=coreapi.model.CallState" json:"state,omitempty"`
 	// Originating phone number or caller identifier.
 	//
@@ -181,7 +190,12 @@ type CallLog struct {
 	// List of manager IDs who participated in or handled the call.
 	//
 	// +kubebuilder:example=["9187","9189"]
-	ManagerIds    []string `protobuf:"bytes,12,rep,name=manager_ids,json=managerIds,proto3" json:"manager_ids,omitempty"`
+	ManagerIds []string `protobuf:"bytes,12,rep,name=manager_ids,json=managerIds,proto3" json:"manager_ids,omitempty"`
+	// Call ID. Same as the ID of the call message in the user chat.
+	//
+	// +kubebuilder:validation:Required
+	// +kubebuilder:example="6912e53c0b958678c533"
+	Id            string `protobuf:"bytes,13,opt,name=id,proto3" json:"id,omitempty"`
 	unknownFields protoimpl.UnknownFields
 	sizeCache     protoimpl.SizeCache
 }
@@ -298,6 +312,13 @@ func (x *CallLog) GetManagerIds() []string {
 		return x.ManagerIds
 	}
 	return nil
+}
+
+func (x *CallLog) GetId() string {
+	if x != nil {
+		return x.Id
+	}
+	return ""
 }
 
 // MeetMessage represents a speech-to-text transcription message within a meet session.
@@ -455,7 +476,7 @@ var File_coreapi_model_meet_proto protoreflect.FileDescriptor
 
 const file_coreapi_model_meet_proto_rawDesc = "" +
 	"\n" +
-	"\x18coreapi/model/meet.proto\x12\rcoreapi.model\x1a\x1bbuf/validate/validate.proto\x1a\x1fcoreapi/model/entity_type.proto\x1a#coreapi/model/message_content.proto\x1a\x1dcoreapi/model/user_chat.proto\x1a\x1fgoogle/protobuf/timestamp.proto\"\xbf\x04\n" +
+	"\x18coreapi/model/meet.proto\x12\rcoreapi.model\x1a\x1bbuf/validate/validate.proto\x1a\x1fcoreapi/model/entity_type.proto\x1a#coreapi/model/message_content.proto\x1a\x1dcoreapi/model/user_chat.proto\x1a\x1fgoogle/protobuf/timestamp.proto\"\xd7\x04\n" +
 	"\aCallLog\x12%\n" +
 	"\n" +
 	"channel_id\x18\x01 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\tchannelId\x12@\n" +
@@ -475,7 +496,8 @@ const file_coreapi_model_meet_proto_rawDesc = "" +
 	"\fuser_chat_id\x18\v \x01(\tR\n" +
 	"userChatId\x12\x1f\n" +
 	"\vmanager_ids\x18\f \x03(\tR\n" +
-	"managerIds\"\xe7\x03\n" +
+	"managerIds\x12\x16\n" +
+	"\x02id\x18\r \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\x02id\"\xe7\x03\n" +
 	"\vMeetMessage\x12\x16\n" +
 	"\x02id\x18\x01 \x01(\tB\x06\xbaH\x03\xc8\x01\x01R\x02id\x12%\n" +
 	"\n" +
@@ -496,11 +518,13 @@ const file_coreapi_model_meet_proto_rawDesc = "" +
 	"\rCallDirection\x12\x1e\n" +
 	"\x1aCALL_DIRECTION_UNSPECIFIED\x10\x00\x12\x1a\n" +
 	"\x16CALL_DIRECTION_INBOUND\x10\x01\x12\x1b\n" +
-	"\x17CALL_DIRECTION_OUTBOUND\x10\x02*W\n" +
+	"\x17CALL_DIRECTION_OUTBOUND\x10\x02*\x84\x01\n" +
 	"\tCallState\x12\x1a\n" +
 	"\x16CALL_STATE_UNSPECIFIED\x10\x00\x12\x16\n" +
 	"\x12CALL_STATE_WAITING\x10\x01\x12\x16\n" +
-	"\x12CALL_STATE_ENGAGED\x10\x02Bb\n" +
+	"\x12CALL_STATE_ENGAGED\x10\x02\x12\x14\n" +
+	"\x10CALL_STATE_ENDED\x10\x03\x12\x15\n" +
+	"\x11CALL_STATE_MISSED\x10\x04Bb\n" +
 	"&io.channel.api.proto.pub.coreapi.modelP\x01Z6github.com/channel-io/ch-proto-public/coreapi/go/modelb\x06proto3"
 
 var (

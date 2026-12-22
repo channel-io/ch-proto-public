@@ -8,7 +8,8 @@ package io.channel.api.proto.pub.coreapi.model;
 /**
  * <pre>
  * Current state of a phone call in its lifecycle. WAITING means the call is ringing
- * or queued and not yet answered; ENGAGED means it is actively connected between participants.
+ * or queued and not yet answered; ENGAGED means it is actively connected between participants;
+ * ENDED means it finished after being answered; MISSED means it finished without being answered.
  * </pre>
  *
  * Protobuf enum {@code coreapi.model.CallState}
@@ -40,6 +41,22 @@ public enum CallState
    * <code>CALL_STATE_ENGAGED = 2;</code>
    */
   CALL_STATE_ENGAGED(2),
+  /**
+   * <pre>
+   * Finished after being answered.
+   * </pre>
+   *
+   * <code>CALL_STATE_ENDED = 3;</code>
+   */
+  CALL_STATE_ENDED(3),
+  /**
+   * <pre>
+   * Finished without being answered.
+   * </pre>
+   *
+   * <code>CALL_STATE_MISSED = 4;</code>
+   */
+  CALL_STATE_MISSED(4),
   UNRECOGNIZED(-1),
   ;
 
@@ -76,6 +93,22 @@ public enum CallState
    * <code>CALL_STATE_ENGAGED = 2;</code>
    */
   public static final int CALL_STATE_ENGAGED_VALUE = 2;
+  /**
+   * <pre>
+   * Finished after being answered.
+   * </pre>
+   *
+   * <code>CALL_STATE_ENDED = 3;</code>
+   */
+  public static final int CALL_STATE_ENDED_VALUE = 3;
+  /**
+   * <pre>
+   * Finished without being answered.
+   * </pre>
+   *
+   * <code>CALL_STATE_MISSED = 4;</code>
+   */
+  public static final int CALL_STATE_MISSED_VALUE = 4;
 
 
   public final int getNumber() {
@@ -105,6 +138,8 @@ public enum CallState
       case 0: return CALL_STATE_UNSPECIFIED;
       case 1: return CALL_STATE_WAITING;
       case 2: return CALL_STATE_ENGAGED;
+      case 3: return CALL_STATE_ENDED;
+      case 4: return CALL_STATE_MISSED;
       default: return null;
     }
   }
@@ -166,7 +201,9 @@ public enum CallState
    */
   public static CallState forString(String value) {
   	switch (value) {
+      case "ended": return CALL_STATE_ENDED;
       case "engaged": return CALL_STATE_ENGAGED;
+      case "missed": return CALL_STATE_MISSED;
       case "waiting": return CALL_STATE_WAITING;
   		default: return CALL_STATE_UNSPECIFIED;
   	}
@@ -177,7 +214,9 @@ public enum CallState
    */
   public final String getString() {
   	switch (this) {
+      case CALL_STATE_ENDED: return "ended";
       case CALL_STATE_ENGAGED: return "engaged";
+      case CALL_STATE_MISSED: return "missed";
       case CALL_STATE_WAITING: return "waiting";
   		default: return null;
   	}
