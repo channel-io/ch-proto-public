@@ -121,7 +121,7 @@ public enum MessageOption
   MESSAGE_OPTION_ALERT_TO_WRITER(12),
   /**
    * <pre>
-   * 이 메시지로 ALF를 호출하지 않습니다.
+   * Do not trigger ALF for this message.
    * </pre>
    *
    * <code>MESSAGE_OPTION_DO_NOT_TRIGGER_ALF = 13;</code>
@@ -245,7 +245,7 @@ public enum MessageOption
   public static final int MESSAGE_OPTION_ALERT_TO_WRITER_VALUE = 12;
   /**
    * <pre>
-   * 이 메시지로 ALF를 호출하지 않습니다.
+   * Do not trigger ALF for this message.
    * </pre>
    *
    * <code>MESSAGE_OPTION_DO_NOT_TRIGGER_ALF = 13;</code>

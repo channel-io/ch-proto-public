@@ -53,7 +53,7 @@ const (
 	MessageOption_MESSAGE_OPTION_SILENT_TO_USER MessageOption = 11
 	// Send an alert notification to the message writer.
 	MessageOption_MESSAGE_OPTION_ALERT_TO_WRITER MessageOption = 12
-	// 이 메시지로 ALF를 호출하지 않습니다.
+	// Do not trigger ALF for this message.
 	MessageOption_MESSAGE_OPTION_DO_NOT_TRIGGER_ALF MessageOption = 13
 )
 
